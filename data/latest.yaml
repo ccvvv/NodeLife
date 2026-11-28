@@ -8,55 +8,52 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- alpn:
-  - h3
-  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: 🇬🇧 英国 | GBR [普通]
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  type: hysteria2
-- name: 🇮🇩 印尼 | IDN [普通]
-  server: 130.94.95.126
+- name: 🇫🇷FR_56|4.0MB/s|P002-260618 [高速]
   port: 443
-  type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sni: 172.64.68.89
+  sub_tag: P002-260618
   tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-  network: tcp
+  type: http
+  udp: true
+- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  name: '🇩🇪 德国 | DEU #4 [高速]'
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  port: 443
+  server: 135.126.21.106
+  skip-cert-verify: true
+  sni: de1-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
 - alpn:
   - h2
-  client-fingerprint: firefox
+  client-fingerprint: edge
   grpc-opts:
-    grpc-mode: gun
     grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | RUS-2 [普通]
+  name: '[OpenRay] 🌐XX-1842 [高速]'
   network: grpc
   port: 443
-  server: leviko-ru0640.shopingggg.ir
+  server: vps3.nemnogogo.com
   servername: vps3.nemnogogo.com
   tls: true
   type: vless
   udp: true
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- type: hysteria
-  name: 🇫🇷_FR_法国_IPV4 [普通]
-  server: 62.210.124.132
-  port: 24667
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
+- name: '🇬🇧 英国 | GBR #1 [e2d6da] [普通]'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
   skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: 🇯🇵JP_2|448KB/s|P002-260618 [高速]
+  password: None
+  port: 343
+  server: 133.18.200.207
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
