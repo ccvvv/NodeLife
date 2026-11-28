@@ -1,47 +1,62 @@
 proxies:
-- name: 🇺🇸US_392|257KB/s|R002-260618 [普通]
-  password: exaxgqkKkd0TAMrCxeonWg==
+- name: 🇫🇷FR_47|4.9MB/s [高速]
+  password: 'null'
   port: 443
-  server: usgp1-cdn-route.couldflare-cdn.com
-  sni: usgp1-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇮FI_10|259KB/s|M003-260806 [普通]
-  password: 1c57654308df6d9b93b2bf749dd9f21ed7355aab8fd7ffbb
-  plugin: v2ray-plugin
-  plugin-opts:
-    host: finland.astroapps.io
-    mode: websocket
-    path: /ccad980a661bd347eaebae0f
-    tls: true
-  port: 443
-  server: finland.astroapps.io
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_417|153KB/s|R002-260618 [普通]
-  port: 443
-  server: 38.28.185.222
+  server: 172.64.69.89
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
+  username: 'null'
   udp: true
-- client-fingerprint: chrome
+- alpn:
+  - h3
+  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: 🇬🇧 英国 | GBR [普通]
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  type: hysteria2
+- name: 🇮🇩 印尼 | IDN [普通]
+  server: 130.94.95.126
+  port: 443
+  type: vless
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
+  network: tcp
+- alpn:
+  - h2
+  client-fingerprint: firefox
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: 50a5f706c8ea4433838a207d435fbf031b008a9a
-  name: 🇳🇱 荷兰 | NLD 2 [高速]
+    grpc-service-name: mobile.api.Event
+  name: 🇷🇺 俄罗斯 | RUS-2 [普通]
   network: grpc
   port: 443
-  server: 51.194.118.38
-  servername: a1259.ve8nzuk.com
+  server: leviko-ru0640.shopingggg.ir
+  servername: vps3.nemnogogo.com
   tls: true
   type: vless
   udp: true
-  uuid: 7ff1e7e1-2b5a-4e53-ae77-1516f9eb7754
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- type: hysteria
+  name: 🇫🇷_FR_法国_IPV4 [普通]
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
