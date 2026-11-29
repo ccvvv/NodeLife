@@ -1,65 +1,91 @@
 proxies:
-- name: 🇫🇷FR_44|5.1MB/s [高速]
-  password: 'null'
+- name: 🇺🇸 27@exclavevpn [高速]
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇫🇷FR_24|3.0MB/s|P002-260618 [高速]
-  password: None
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_199|512KB/s|R002-260618 [高速]
-  port: 443
-  server: 162.244.227.36
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_174|791KB/s|R002-260618 [高速]
-  port: 443
-  server: 24.225.10.211
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱NL_246|5.7MB/s [高速]
-  password: 'null'
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
+  server: 135.126.21.106
+  sni: de1-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
 - alpn:
-  - h2
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: '[OpenRay] 🌐XX-1842 [高速]'
-  network: grpc
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸_US_美国_IPV4 (3) [高速]
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- client-fingerprint: chrome
+  name: 🇮🇩 印尼 | IDN [高速]
+  network: tcp
+  packet-encoding: xudp
   port: 443
-  server: vps3.nemnogogo.com
-  servername: vps3.nemnogogo.com
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  server: 130.94.95.126
+  servername: navi.bankrate.com
+  tls: true
+  type: vless
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+- name: 🇳🇱NL_173|4.7MB/s|R002-260618 [高速]
+  port: 443
+  server: 5.255.97.222
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[768.2ms +/-5ms] 4Jadi-3b36d47d8c [高速]'
+  server: 217.60.14.70
+  port: 6789
+  type: vless
+  uuid: 4748fc40-2026-4d6a-a64d-5dba4f7f6ef8
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: orvexe.app
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- client-fingerprint: chrome
+  name: 🇳🇱 荷兰 | NLD [139d97] [高速]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 13.141.36.10
+  servername: 5d0319t.nl7.h1clayd.click
   tls: true
   type: vless
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 西班牙_A5824C [普通]
+  port: 443
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
+  server: 196.196.148.90
+  servername: 7aa271t.es9.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
 - client-fingerprint: firefox
   grpc-opts:
+    grpc-mode: gun
     grpc-service-name: mobile.api.Event
-  name: '[OpenRay] 🇧🇷BR-114 [高速]'
+  name: 🇷🇺 俄罗斯 | RUS 3 [高速]
   network: grpc
   port: 443
   server: 201.51.12.98
@@ -68,25 +94,13 @@ proxies:
   type: vless
   udp: true
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: https://alvin9999.com [高速]
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
+- name: 🇸🇬SG_28|647KB/s|K001-260618 [高速]
+  password: None
+  port: 443
+  server: 154.26.139.24
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- alpn:
-  - h3
-  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: 🇬🇧 英国 | GBR [普通]
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  type: hysteria2
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
