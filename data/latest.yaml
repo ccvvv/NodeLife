@@ -1,52 +1,55 @@
 proxies:
-- client-fingerprint: chrome
-  name: 🇮🇩 印尼 | IDN [高速]
-  network: tcp
-  packet-encoding: xudp
+- name: US_speednode_0027 [高速]
   port: 443
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  server: 130.94.95.126
-  servername: navi.bankrate.com
-  tls: true
-  type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-- name: 🇺🇸US_7|3.0MB/s [高速]
-  port: 9002
-  server: 138.199.35.200
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[884.1ms +/-9ms] 4Mohsen-54ee754315 [高速]'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇫🇷FR_77|3.9MB/s|P002-260618 [高速]
+  password: None
   port: 443
-  server: 47.254.171.1
-  type: ss
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 西班牙_A5824C [高速]
+- name: 🇳🇱 荷兰 | NLD [高速]
+  server: lesson134.schoolpizorbz.xyz
   port: 443
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-  server: 196.196.148.90
-  servername: 7aa271t.es9.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- name: '[OpenRay] 🇷🇺RU-212 [普通]'
-  type: vless
-  server: 196.240.125.12
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-v2-6b09ce88.vmagnum.win
+    public-key: jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk
+    short-id: d115b28714b7f1c6
+  servername: lesson134.schoolpizorbz.xyz
   client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /01bd7d73e1
+    host: lesson134.schoolpizorbz.xyz
+    mode: auto
+  udp: true
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '50'
+  name: 🇫🇷FR_2|1.4MB/s [普通]
+  obfs: ''
+  port: 24667
+  protocol: ''
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '10'
+- cipher: aes-256-gcm
+  name: 🇮🇹_IT_意大利_IPV4 (4) [高速]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
