@@ -12,24 +12,23 @@ proxies:
   tls: true
   type: vless
   uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 [597.2ms +/-4ms] 13637@proxy_online_net [高速]
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
-  udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_1|2.7MB/s [普通]
-  password: 2902c46c8493
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+  name: US美国(mibei77.com 米贝节点分享) (28) [普通]
+  network: grpc
   port: 443
-  server: ibsdsf.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  server: 162.35.101.177
+  servername: 0592efg.us8.h1clayd.click
+  skip-cert-verify: false
+  sni: 0592efg.us8.h1clayd.click
   tls: true
-  type: anytls
+  type: vless
   udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 🇺🇸US_7|3.0MB/s [高速]
   port: 9002
   server: 138.199.35.200
@@ -46,23 +45,6 @@ proxies:
   skip-cert-verify: false
   tls: false
   type: ss
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 7acacc2cc9d3
-  name: '[604.6ms +/-5ms] 13631@proxy_online_net [高速]'
-  network: grpc
-  port: 25812
-  reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
-    support-x25519mlkem768: true
-  server: 103.200.28.8
-  servername: cz2.jetstoreapp.ru
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
 - name: '[OpenRay] 🇷🇺RU-212 [普通]'
   type: vless
   server: 196.240.125.12
