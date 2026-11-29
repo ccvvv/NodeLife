@@ -12,23 +12,6 @@ proxies:
   tls: true
   type: vless
   uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: US美国(mibei77.com 米贝节点分享) (28) [普通]
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 162.35.101.177
-  servername: 0592efg.us8.h1clayd.click
-  skip-cert-verify: false
-  sni: 0592efg.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 🇺🇸US_7|3.0MB/s [高速]
   port: 9002
   server: 138.199.35.200
@@ -37,14 +20,26 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: 🇮🇹_IT_意大利_IPV4 (3) [高速]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  skip-cert-verify: false
-  tls: false
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[884.1ms +/-9ms] 4Mohsen-54ee754315 [高速]'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.171.1
   type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 西班牙_A5824C [高速]
+  port: 443
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: 42426c882c5fcd41
+  server: 196.196.148.90
+  servername: 7aa271t.es9.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
 - name: '[OpenRay] 🇷🇺RU-212 [普通]'
   type: vless
   server: 196.240.125.12
