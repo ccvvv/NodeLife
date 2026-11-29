@@ -1,31 +1,47 @@
 proxies:
-- name: 🇫🇷FR_47|4.9MB/s [高速]
+- name: 🇫🇷FR_44|5.1MB/s [高速]
   password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
   udp: true
-- name: 🇫🇷FR_56|4.0MB/s|P002-260618 [高速]
+  username: 'null'
+- name: 🇫🇷FR_24|3.0MB/s|P002-260618 [高速]
+  password: None
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
-  sni: 172.64.68.89
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  name: '🇩🇪 德国 | DEU #4 [高速]'
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+- name: 🇺🇸US_199|512KB/s|R002-260618 [高速]
   port: 443
-  server: 135.126.21.106
+  server: 162.244.227.36
   skip-cert-verify: true
-  sni: de1-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_174|791KB/s|R002-260618 [高速]
+  port: 443
+  server: 24.225.10.211
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL_246|5.7MB/s [高速]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - alpn:
   - h2
   client-fingerprint: edge
@@ -40,20 +56,37 @@ proxies:
   type: vless
   udp: true
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: '🇬🇧 英国 | GBR #1 [e2d6da] [普通]'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: '[OpenRay] 🇧🇷BR-114 [高速]'
+  network: grpc
+  port: 443
+  server: 201.51.12.98
+  servername: vps3.nemnogogo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: https://alvin9999.com [高速]
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- alpn:
+  - h3
+  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: 🇬🇧 英国 | GBR [普通]
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
   skip-cert-verify: true
   sni: mother-earth.fyi
-  tls: false
   type: hysteria2
-- name: 🇯🇵JP_2|448KB/s|P002-260618 [高速]
-  password: None
-  port: 343
-  server: 133.18.200.207
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
