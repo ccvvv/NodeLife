@@ -1,76 +1,63 @@
 proxies:
-- name: '[283.0ms +/-29ms] http-172.64.69.89 [高速]'
-  server: 172.64.69.89
+- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: '🇬🇧 英国 | GBR #1 [高速]'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- client-fingerprint: firefox
+  name: 🇳🇱 荷兰 | NLD 3 [高速]
+  network: xhttp
   port: 443
-  type: http
+  reality-opts:
+    public-key: jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk
+    short-id: d115b28714b7f1c6
+  server: 31.77.9.90
+  servername: lesson134.schoolpizorbz.xyz
   tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_528|5.4MB/s [602eec94e97e] [高速]
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  xhttp-opts:
+    host: lesson134.schoolpizorbz.xyz
+    path: /01bd7d73e1
+- name: 🇷🇺RU_1|1.4MB/s|P002-260618 [4f398a6473cd] [高速]
   password: 'null'
-  port: 443
-  server: 172.64.69.89
+  port: 1446
+  server: 46.29.166.134
   skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
+- name: '[296.0ms +/-3ms] http-138.199.35.219 [高速]'
+  server: 138.199.35.219
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - cipher: aes-256-gcm
-  delay: 556
-  name: 意大利 - Milan - 2 [高速]
+  name: '[SS] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e690e14e [高速]'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
+  tfo: false
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹_IT_意大利_IPV4 (10) [高速]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇳🇿 NZ
-  delay: 544
-  name: 意大利 - Milan - 7 [高速]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  type: ss
-- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f [高速]'
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL] [555b09] [高速]
-  type: vless
-  server: 196.240.125.13
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-v1-6b09ce88.vmagnum.win
-  client-fingerprint: firefox
-- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881 [高速]'
+- name: '[578.1ms +/-3ms] http-84.17.47.148 [高速]'
+  server: 84.17.47.148
   port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tfo: false
-  tls: true
   type: http
-- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d [高速]'
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  tfo: false
   tls: true
-  type: http
-- client-fingerprint: firefox
-  name: '[VLESS] A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_e0876948 [高速]'
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: '[VLESS] A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_8a208f4c [普通]'
   port: 443
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
@@ -82,31 +69,3 @@ proxies:
   tls: true
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-  name: 🇺🇸 美国 | USA 10 [1f1ced] [普通]
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 162.35.101.177
-  servername: 0592efg.us8.h1clayd.click
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- client-fingerprint: chrome
-  name: 🇮🇩 印尼 | IDN [高速]
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  server: 130.94.95.126
-  servername: navi.bankrate.com
-  tls: true
-  type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
