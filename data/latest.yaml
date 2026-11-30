@@ -1,60 +1,86 @@
 proxies:
-- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '🇬🇧 英国 | GBR #1 [高速]'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
+- name: 🇺🇸US_528|5.4MB/s [602eec94e97e] [高速]
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
   skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: 🇩🇪DE_13|1.5MB/s|R002-260618 [266849609edd] [高速]
-  port: 8443
-  server: 77.221.136.60
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[283.0ms +/-29ms] http-172.64.69.89 [高速]'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇳🇱NL_199|4.6MB/s|R002-260618 [18c6b27f8218] [高速]
+  port: 443
+  server: 5.255.97.222
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-  name: 🇺🇸 美国 | USA 10 [1f1ced] [普通]
-  network: grpc
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #5 [高速]'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #2 [7c4e28] [高速]'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f [高速]'
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #6 [高速]'
+  network: xhttp
   port: 443
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 162.35.101.177
-  servername: 0592efg.us8.h1clayd.click
+  server: qqqqqqq.3hi.ccwu.cc
+  servername: qqqqqqq.3hi.ccwu.cc
   tls: true
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: '[296.0ms +/-3ms] http-138.199.35.219 [高速]'
-  server: 138.199.35.219
-  port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: '[SS] C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_30207bf9 [高速]'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  tfo: false
-  type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹_IT_意大利_IPV4 (8) [普通]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  skip-cert-verify: false
-  tls: false
-  type: ss
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: qqqqqqq.3hi.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
 - alpn:
   - http/1.1
   client-fingerprint: android
@@ -71,25 +97,3 @@ proxies:
     host: qqqq.3hi.ccwu.cc
     mode: auto
     path: /EvWssEcPbZoQUZQQrOeEycl
-- client-fingerprint: chrome
-  name: '[VLESS] A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_8a208f4c [普通]'
-  port: 443
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  server: 196.196.148.85
-  servername: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- type: anytls
-  name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4 [高速]
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
-  skip-cert-verify: true
