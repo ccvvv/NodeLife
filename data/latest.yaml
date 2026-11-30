@@ -8,32 +8,29 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- client-fingerprint: firefox
-  name: 🇳🇱 荷兰 | NLD 3 [高速]
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk
-    short-id: d115b28714b7f1c6
-  server: 31.77.9.90
-  servername: lesson134.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  xhttp-opts:
-    host: lesson134.schoolpizorbz.xyz
-    path: /01bd7d73e1
-- name: 🇷🇺RU_1|1.4MB/s|P002-260618 [4f398a6473cd] [高速]
-  password: 'null'
-  port: 1446
-  server: 46.29.166.134
+- name: 🇩🇪DE_13|1.5MB/s|R002-260618 [266849609edd] [高速]
+  port: 8443
+  server: 77.221.136.60
   skip-cert-verify: true
-  sub_tag: P002-260618
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
+- client-fingerprint: edge
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 99f2107b03f8
+  name: 🇺🇸 美国 | USA 10 [1f1ced] [普通]
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  server: 162.35.101.177
+  servername: 0592efg.us8.h1clayd.click
+  tls: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: '[296.0ms +/-3ms] http-138.199.35.219 [高速]'
   server: 138.199.35.219
   port: 9002
@@ -43,19 +40,37 @@ proxies:
   tls: true
   skip-cert-verify: true
 - cipher: aes-256-gcm
-  name: '[SS] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e690e14e [高速]'
+  name: '[SS] C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_30207bf9 [高速]'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.72
+  server: 202.50.253.36
   tfo: false
   type: ss
   udp: true
-- name: '[578.1ms +/-3ms] http-84.17.47.148 [高速]'
-  server: 84.17.47.148
-  port: 9002
-  type: http
+- cipher: aes-256-gcm
+  name: 🇮🇹_IT_意大利_IPV4 (8) [普通]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  skip-cert-verify: false
+  tls: false
+  type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #3 [普通]'
+  network: xhttp
+  port: 443
+  server: qqqq.3hi.ccwu.cc
+  servername: qqqq.3hi.ccwu.cc
   tls: true
-  skip-cert-verify: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: qqqq.3hi.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
 - client-fingerprint: chrome
   name: '[VLESS] A🟢🇳🇱res[🤖💬🔮🎮]_dokng.com_8a208f4c [普通]'
   port: 443
@@ -69,3 +84,12 @@ proxies:
   tls: true
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- type: anytls
+  name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4 [高速]
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
