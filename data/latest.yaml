@@ -1,4 +1,14 @@
 proxies:
+- name: 🇺🇸US_563|927KB/s|K001-260618 [5947239cc5a1] [高速]
+  password: None
+  port: 9443
+  server: 154.47.25.78
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: 🇩🇪DE_2|1.8MB/s [高速]
   password: 'null'
   port: 443
@@ -7,52 +17,1143 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: 🇺🇸 United States | 🌐 | [BL] [0dda65] [高速]
+  type: vless
+  server: minimize-evenness.cdn-content.com
+  port: 443
+  uuid: abd924f4-132d-4ad3-ac2a-3aa01b8e5923
+  udp: true
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: 🇺🇸US_115|758KB/s|R002-260618 [1fd0f978ab09] [高速]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸US_175|758KB/s|P002-260618 [7fb6ee20b3bd] [高速]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸US_90|657KB/s|R002-260618 [edefc1e55ed7] [高速]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸US_161|789KB/s|P002-260618 [2066bdd63838] [高速]
+  password: None
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_145|802KB/s|P002-260618 [cc2d161c221c] [高速]
+  password: None
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 United States | 🌐 | [BL] [648b64] [高速]
+  type: vless
+  server: minimize-evenness.cdn-content.com
+  port: 443
+  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
+  udp: true
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: '[HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 [高速]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_235|282KB/s|K001-260618 [c6e1aea44c4a] [高速]
+  password: None
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸US_187|765KB/s|P002-260618 [9411ee14b7b3] [高速]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸 United States | 🌐 | [BL] [02c824] [高速]
+  type: vless
+  server: grimness-backlogs.cdn-content.com
+  port: 443
+  uuid: 01520a52-6d92-4683-b525-00d5df476dce
+  udp: true
+  tls: true
+  servername: grimness-backlogs.cdn-content.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: grimness-backlogs.cdn-content.com
+- name: 🇺🇸US_195|749KB/s|P002-260618 [2df51a0db43f] [高速]
+  password: None
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_31|1.9MB/s [高速]
+  network: ws
+  port: 443
+  server: 151.101.129.242
+  servername: minimize-evenness.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cd9e00aa-3581-42e4-a35c-56ae3a521159
+  ws-opts:
+    headers:
+      Host: minimize-evenness.cdn-content.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /ws
+  xudp: true
+- name: 🇺🇸 United States | 🌐 | [BL] [8df94d] [高速]
+  type: vless
+  server: bounded-crammed.video-streams.org
+  port: 443
+  uuid: 9819d5c6-bc6e-4e31-8af7-c023ecff6022
+  udp: true
+  tls: true
+  servername: bounded-crammed.video-streams.org
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: bounded-crammed.video-streams.org
+- name: 🇺🇸US_470|810KB/s|R002-260618 [bddf99e54974] [高速]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: grimness-backlogs.cdn-content.com
+  port: 443
+  uuid: 0097844e-b939-4d50-93f3-591debdceb55
+  udp: true
+  tls: true
+  servername: grimness-backlogs.cdn-content.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: grimness-backlogs.cdn-content.com
+- name: 🇺🇸US_23|376KB/s [高速]
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 🇺🇸US_125|758KB/s|R002-260618 [99f87f2b140a] [高速]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸US_120|758KB/s|R002-260618 [57beb1e2a7df] [高速]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_18|1.9MB/s [高速]
+  network: ws
+  port: 443
+  server: ghosts-spasm.quick-cdn.net
+  servername: ghosts-spasm.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 018a6ab7-f54c-4a1c-bfc5-d6b04e6545d1
+  ws-opts:
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L21 Build/HUAWEICAM-L21; wv)
+        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/62.0.3202.84 Mobile
+        Safari/537.36
+    path: /ws
+  xudp: true
+- name: Igareck Node 059 | 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: 8a9b898d-5658-4f77-9fe9-5ff5b61fa107
+  udp: true
+  tls: true
+  servername: piracy-android.video-streams.org
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: 🇺🇸 United States | 🌐 | [BL] [76d635] [高速]
+  type: vless
+  server: 151.101.129.242
+  port: 443
+  uuid: 7e8d6cdc-794e-4bfb-bda7-6d9be6a71435
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- name: 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8] [高速]
+  password: ''
+  port: 9443
+  server: 76.164.193.18
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸 United States | 🌐 | [BL] [dec596] [高速]
+  type: vless
+  server: bounded-crammed.video-streams.org
+  port: 443
+  uuid: 7430b11a-3b3e-4806-9a44-638caf36cabb
+  udp: true
+  tls: true
+  servername: bounded-crammed.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: bounded-crammed.video-streams.org
+- name: 🇺🇸 United States | 🌐 | [BL] [81a12a] [高速]
+  type: vless
+  server: minimize-evenness.cdn-content.com
+  port: 443
+  uuid: daed3ca3-6b04-44e3-bd55-a9995e88d70b
+  udp: true
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: 🇺🇸 United States | 🌐 | [BL] [f00f0d] [高速]
+  type: vless
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  uuid: 57125715-05a3-4ece-9943-2b22b37582dd
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- name: 🇺🇸 United States | 🌐 | [BL] [407eb8] [高速]
+  type: vless
+  server: 151.101.1.242
+  port: 443
+  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
+  udp: true
+  tls: true
+  servername: piracy-android.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: Igareck Node 065 | 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: 9760fa51-423f-4000-9dd8-15eccf811982
+  udp: true
+  tls: true
+  servername: piracy-android.video-streams.org
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: Igareck Node 099 | 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  uuid: e4c62709-2791-4033-bbcc-c0a7c90d0f62
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: Igareck Node 068 | 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: 151.101.193.242
+  port: 443
+  uuid: 9aac1860-5ac5-425b-8deb-3ac7c5828b44
+  udp: true
+  tls: true
+  servername: piracy-android.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: Igareck Node 021 | 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: bounded-crammed.video-streams.org
+  port: 443
+  uuid: 18dee1c0-77be-4596-88d6-c23bd83fdae6
+  udp: true
+  tls: true
+  servername: bounded-crammed.video-streams.org
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: bounded-crammed.video-streams.org
+- name: Igareck Node 076 | 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  uuid: aaca0219-87e0-4cb8-b5c8-dd61f0dc4978
+  udp: true
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+- name: Igareck Node 032 | 🇺🇸 United States | 🌐 | [BL] [高速]
+  type: vless
+  server: 151.101.193.242
+  port: 443
+  uuid: 51a8d623-0d6d-4018-82f4-84b76d5bd015
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: 🇺🇸 United States, Marietta | [BL] [高速]
+  type: vless
+  server: x9f2.guiming.net
+  port: 8443
+  uuid: cbf3b4be-b3a8-4f70-bd28-988e72f7d46d
+  udp: true
+  tls: true
+  servername: x9f2.guiming.net
+  network: ws
+  ws-opts:
+    path: /d8f3k2m9
+    headers:
+      Host: x9f2.guiming.net
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2077292971 [高速]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  server: 89.124.92.143
+  servername: gpuger1.inboxlv.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+- name: IE_speednode_0009 [高速]
+  port: 443
+  server: 34.249.214.108
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇮🇪IE_1|381KB/s|K001-260618 [高速]
+  password: None
+  port: 443
+  server: 18.200.158.139
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 🇳🇱NL_199|4.6MB/s|R002-260618 [18c6b27f8218] [高速]
+  port: 443
+  server: 5.255.97.222
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL_16|326KB/s|R002-260618 [高速]
+  password: 'null'
+  port: 443
+  server: 103.97.88.154
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 🇳🇱NL_122|5.2MB/s|P002-260618 [e4e8d92b2a08] [高速]
+  password: 'null'
+  port: 443
+  server: 5.255.118.82
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db] [高速]
+  password: None
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: NL_speednode_0014 [高速]
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL_22|374KB/s [高速]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 🇳🇱NL_78|5.4MB/s|R002-260618 [a92bf8b04615] [高速]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[683.4ms +/-6ms] http-84.17.47.124 [高速]'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇳🇱NL_100|3.2MB/s|P002-260618 [5d22a4a266cd] [高速]
+  password: ''
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇩🇪DE_63|1.4MB/s|P002-260618 [3ddd56489581] [高速]
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0005 [高速]
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN [高速]
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: 🇮🇱IL_1|1.3MB/s|R002-260618 [bb294b91a05b] [高速]
+  port: 443
+  server: 62.90.77.30
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_46|1.3MB/s|P002-260618 [4a642eb93bc8] [高速]
+  password: None
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_49|1.3MB/s [fc3f5de9db16] [高速]
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_4|245KB/s|R002-260618 [高速]
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  sni: www.bing.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇲🇰MK_1|98KB/s|P002-260618 [高速]
+  port: 443
+  server: 185.225.28.50
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_92|1.6MB/s|P002-260618 [4807a0b46f49] [高速]
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  sni: www.bing.com
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_1|1.0MB/s|K001-260618 [高速]
+  password: None
+  port: 9002
+  server: 193.176.84.18
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 🇦🇱AL_1|1.0MB/s|K001-260618 [eff7a552152d] [高速]
+  password: ''
+  port: 9443
+  server: 31.171.155.210
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: ❓Other_8|812KB/s|R002-260618 [高速]
+  password: None
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_95|1.0MB/s [1174d8efe1df] [高速]
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0024 [高速]
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_70|1.8MB/s|R002-260618 [61c144b57058] [高速]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.32
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇷🇴RO_15|1.4MB/s|P002-260618 [6ae474347dac] [高速]
+  password: None
+  port: 9002
+  server: 193.176.84.29
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_6|631KB/s [61dec4b6ad88] [高速]
+  password: ''
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇳🇱NL_14|300KB/s [高速]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾|@ripaojiedian [高速]
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- name: 🇸🇬SG_30|417KB/s|K001-260618 [70b4ebb2f0c1] [高速]
+  password: None
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇿🇦ZA_3|434KB/s|R002-260618 [e6b436fc95c7] [高速]
+  port: 443
+  server: 197.242.159.23
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- ip: 172.16.0.2/32
+  mtu: 1380
+  name: ❓Other_4|2.9MB/s [普通]
+  port: 2371
+  presharedkey: ''
+  private-key: CBMxaub4dG7Q9W91x4+lUCqtF9eV1BN+4osBfWZNXHs=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 225
+  - 17
+  - 205
+  server: 162.159.195.4
+  type: wireguard
+  udp: true
+- name: 🇺🇸US_363|973KB/s|K001-260618 [386af4af2bf0] [普通]
+  password: None
+  port: 9443
+  server: 149.88.21.140
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 🇨🇳CN_1|1.0MB/s [普通]
+  port: 955
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.100
+  type: wireguard
+  udp: true
+- name: 🇺🇸US_459|819KB/s|R002-260618 [8d0ae097fc88] [普通]
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sni: 138.199.35.218
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 United States | 🌐 | [BL] [0c578f] [普通]
+  type: vless
+  server: 151.101.193.242
+  port: 443
+  uuid: 9819d5c6-bc6e-4e31-8af7-c023ecff6022
+  udp: true
+  tls: true
+  servername: bounded-crammed.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: bounded-crammed.video-streams.org
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇺🇸US_25|2.4MB/s [普通]
+  network: ws
+  port: 443
+  server: 151.101.193.242
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9aac1860-5ac5-425b-8deb-3ac7c5828b44
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17
+        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+    path: /ws
+  xudp: true
+- name: 🇺🇸US_2|300KB/s|P002-260618 [普通]
+  password: ''
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 🇺🇸US_79|798KB/s|P002-260618 [0002809537c4] [普通]
+  password: None
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b] [普通]
+  port: 443
+  server: 137.175.22.98
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[OpenRay] 🇺🇸US-747 [普通]'
+  port: 1080
+  server: 198.199.86.11
+  type: socks5
+  udp: true
+  username: Og
+- name: 🇺🇸US_478|301KB/s|R002-260618 [22a5f322cb38] [普通]
+  port: 443
+  server: 137.175.22.85
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[OpenRay] 🇺🇸US-766 [普通]'
+  password: ppyefe3k
+  port: 62000
+  server: 23.230.200.176
+  type: socks5
+  udp: true
+  username: u1f0cijj
+- name: ❓Other_14|242KB/s [df06e1bbe9ca] [普通]
+  password: ''
+  port: 8090
+  server: 66.153.187.90
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: Igareck Node 102 | 🇺🇸 United States | 🌐 | [BL] [普通]
+  type: vless
+  server: 151.101.65.242
+  port: 443
+  uuid: e8bec62c-ba78-45e9-a216-44c1a138b88d
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: 🇺🇸US_589|192KB/s|R002-260618 [1951de2415e0] [普通]
+  password: kingstar123++
+  port: 62000
+  server: 23.230.200.250
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: kingstar123
+- name: 🇺🇸US_541|163KB/s|R002-260618 [39215ca34ddc] [普通]
+  port: 443
+  server: 137.175.22.72
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: '[SS] D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_48d202d9 [普通]'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  tfo: false
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_11|2.5MB/s|B007-260618 [1439e0c87ad5] [普通]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: 🇺🇸 United States | 🌐 | [BL] [ad867b] [普通]
+  type: vless
+  server: 146.75.37.242
+  port: 443
+  uuid: abd924f4-132d-4ad3-ac2a-3aa01b8e5923
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- cipher: aes-256-gcm
+  delay: 554
+  name: 意大利 - Milan - 9 [普通]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_3|1.1MB/s [普通]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  type: ss
+  udp: true
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2001059189 [普通]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰 | NLD 6 [普通]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 185.134.203.106
+  servername: api.vk.me
+  tls: true
+  type: vless
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+- name: 🇳🇱NL_260|4.9MB/s [4e3c585c028c] [普通]
+  password: 'null'
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇳🇱NL_8|3.7MB/s|P002-260618 [441de0340377] [普通]
+  password: None
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰 | NLD 4 [普通]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  server: data5.inboxlv.app
+  servername: data5.inboxlv.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+- name: '[OpenRay] 🇷🇺RU-142 [普通]'
+  network: ws
+  port: 2200
+  server: 194.26.229.207
+  type: vless
+  udp: true
+  uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
+  ws-opts:
+    path: /v1
+- name: 🇸🇬SG_1|1.3MB/s [普通]
+  password: ''
+  port: 9090
+  server: 128.199.113.85
+  skip-cert-verify: true
+  type: http
+  username: ''
+- name: 🇩🇪DE_18|588KB/s|P002-260618 [8cc6d3155b9a] [普通]
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 167.172.172.190
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 荷兰_B290E4 [普通]
+  port: 443
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  server: data5.inboxlv.app
+  servername: data5.inboxlv.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+- name: 🇷🇴RO_3|449KB/s|R002-260618 [普通]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 🇷🇴RO_5|1.8MB/s|P002-260618 [eb9a3fe188dc] [普通]
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: Igareck Node 135 | 🇧🇪 Belgium， Zaventem | [BL] [普通]
+  type: ss
+  server: belgium.astroapps.io
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: c40d60d1c847e63098058c7524680f349c9042f932d8e79c
+  udp: true
+  plugin: v2ray-plugin
+  plugin-opts:
+    mode: websocket
+    host: belgium.astroapps.io
+    path: /7a0f74508333399db96164d7
+    tls: true
+    obfs: websocket
+    obfs-host: belgium.astroapps.io
+- name: 🇷🇴RO_23|1.7MB/s|P002-260618 [ca40bf62f458] [普通]
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇮🇩ID_6|601KB/s|R002-260618 [6f5e9265b2e4] [普通]
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.32
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: gebHTLF6
+- client-fingerprint: firefox
+  name: 🇹🇷 土耳其 | TUR 18 [普通]
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  server: 87.120.106.95
+  servername: rss.worldoftanks.asia
+  tls: true
+  type: vless
+  udp: true
+  uuid: ecdde9cd-2c7f-4a4e-9ad5-ecef6e5f145d
+  xhttp-opts:
+    host: rss.worldoftanks.asia
+    path: /
+- client-fingerprint: chrome
+  name: 🇯🇵JP_71|65KB/s|A004-260618 [d5185948c80f] [普通]
+  network: ws
+  port: 443
+  server: 172.67.156.147
+  servername: jp3.yohototo.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - alpn:
   - h3
-  auth_str: dongtaiwang.com
+  auth_str: github.com/Alvin9999-newpac/fanqiang
   down: '55'
-  name: 🇫🇷FR_1|1.1MB/s [高速]
+  name: 🇺🇸US_1|1.0MB/s [高速]
   obfs: ''
-  port: 36699
+  port: 22335
   protocol: ''
-  server: 163.172.117.163
+  server: 198.200.57.142
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   up: '11'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Igareck Node 026 | 🇮🇹 Italy， Castel Maggiore | [BL] [高速]
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  server: 217.60.57.76
-  servername: glyphs.larchstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- client-fingerprint: firefox
-  name: vless-2075683988 [高速]
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  server: c12d96t.es7.h1clayd.click
-  servername: c12d96t.es7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: ❓Other_44|119KB/s|R002-260618 [普通]
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  sub_tag: R002-260618
-  tls: false
-  type: http
-  udp: true
-  username: fQ67Dpe5dU
