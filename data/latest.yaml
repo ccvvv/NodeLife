@@ -1,12 +1,4 @@
 proxies:
-- name: 🇩🇪DE_3|3.2MB/s [高速]
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - name: 🇩🇪DE_2|1.8MB/s [高速]
   password: 'null'
   port: 443
@@ -15,21 +7,22 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- down: ''
-  fingerprint: ''
-  name: 🇩🇪DE_4|4.6MB/s [高速]
-  obfs: salamander
-  obfs-password: ovhugc2itg9w5jyx
-  password: 71rv8razg7dylovi
-  port: 30000
-  server: 128.140.7.223
-  skip-cert-verify: false
-  sni: dash.mahdighofran.xyz
-  type: hysteria2
-  up: ''
-- client-fingerprint: chrome
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_1|1.1MB/s [高速]
+  obfs: ''
+  port: 36699
+  protocol: ''
+  server: 163.172.117.163
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: Igareck Node 027 | 🇮🇹 Italy， Castel Maggiore | [BL] [高速]
+  name: Igareck Node 026 | 🇮🇹 Italy， Castel Maggiore | [BL] [高速]
   network: tcp
   port: 8443
   reality-opts:
@@ -41,15 +34,19 @@ proxies:
   type: vless
   udp: true
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- name: 🇺🇸US_528|5.4MB/s [602eec94e97e] [高速]
-  password: 'null'
+- client-fingerprint: firefox
+  name: vless-2075683988 [高速]
+  network: tcp
   port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
+  server: c12d96t.es7.h1clayd.click
+  servername: c12d96t.es7.h1clayd.click
   tls: true
-  type: http
+  type: vless
   udp: true
-  username: 'null'
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - name: ❓Other_44|119KB/s|R002-260618 [普通]
   password: gs4BXwT6SW
   port: 10988
