@@ -1,137 +1,224 @@
 proxies:
-- name: Igareck Node 065 | 🇺🇸 United States | 🌐 | [BL] [高速]
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 9760fa51-423f-4000-9dd8-15eccf811982
-  udp: true
-  tls: true
-  servername: piracy-android.video-streams.org
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #3 [高速]'
+  name: nl|6a01|puddincat07@Telegram [普通]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.90
+  server: 202.50.253.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_3|1.1MB/s [普通]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN [高速]
-  password: 0324fbc29561
+- name: 🇺🇸US_3|1.1MB/s [普通]
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
+- name: 🇷🇸RS_1|2.3MB/s [普通]
   port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  tls: true
-  type: anytls
-  udp: true
-- name: 🇺🇸US_7|1.1MB/s [高速]
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  port: 5443
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  tls: true
-  type: http
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
-- name: NL_speednode_0022 [高速]
-  port: 9002
-  server: 84.17.47.124
+  server: 146.70.221.18
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_4|208KB/s|A004-260618 [高速]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇷🇴RO_2|211KB/s|R002-260618 [高速]
+- name: NL_speednode_0015 [普通]
   password: 'null'
   port: 9002
-  server: 193.176.84.40
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: NL_speednode_0021 [普通]
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  delay: 554
+  name: 意大利 - Milan - 9 [普通]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷_FR_法国_IPV4 [普通]
+  password: dongtaiwang.com
+  port: 24667
+  server: 62.210.124.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- cipher: aes-256-gcm
+  name: 🇮🇹_IT_意大利_IPV4 [普通]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  skip-cert-verify: false
+  tls: false
+  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰 | NLD 4 [普通]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  server: data5.inboxlv.app
+  servername: data5.inboxlv.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+- name: 🇮🇪IE_1|381KB/s|K001-260618 [普通]
+  password: None
+  port: 443
+  server: 18.200.158.139
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 🇮🇪IE_2|142KB/s|R002-260618 [普通]
+  port: 443
+  server: 149.88.96.1
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_3|449KB/s|R002-260618 [普通]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.22
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   username: 'null'
   udp: true
-- client-fingerprint: edge
+- name: ❓Other_8|812KB/s|R002-260618 [普通]
+  password: None
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_24|248KB/s|R002-260618 [普通]
+  port: 8443
+  server: 45.145.72.122
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇬🇪GE_1|70KB/s|R002-260618 [普通]
+  port: 443
+  server: 195.54.178.210
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[653.9ms +/-4ms] http-158.173.154.4 [普通]'
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[762.2ms +/-2ms] http-84.17.47.123 [普通]'
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2078012582 [高速]
-  network: raw
+  name: vless-2077292971 [普通]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  server: 89.124.92.143
+  servername: gpuger1.inboxlv.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-1827835706 [普通]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: vless-2078012449 [普通]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  server: data3.inboxlv.app
+  servername: data3.inboxlv.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇮🇹IT_9|1.5MB/s [普通]
   port: 8443
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: c41e35299956dfb4
   server: 217.60.57.76
   servername: glyphs.larchstatic.com
+  skip-cert-verify: true
+  sni: glyphs.larchstatic.com
   tls: true
   type: vless
   udp: true
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- name: 🇳🇱NL_6|3.0MB/s [高速]
-  password: 'null'
-  port: 9002
-  server: 84.17.47.146
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '50'
+  name: 🇫🇷FR_5|3.0MB/s [普通]
+  obfs: ''
+  port: 24667
+  protocol: ''
+  server: 62.210.70.191
   skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_20|1.2MB/s [高速]
-  network: ws
-  port: 443
-  server: adheres-scruple.quick-cdn.net
-  servername: adheres-scruple.quick-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4f46eb95-a57f-457f-895f-f50e6ad9f164
-  ws-opts:
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.181 Safari/537.36
-    path: /ws
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_29|1.8MB/s [高速]
-  network: ws
-  port: 443
-  server: ghosts-spasm.quick-cdn.net
-  servername: ghosts-spasm.quick-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc97af40-e59a-4d96-b0a3-349c35e45b48
-  ws-opts:
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/46.0.2490.71 Safari/537.36
-    path: /ws
-  xudp: true
+  sni: ''
+  type: hysteria
+  up: '10'
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 21ddcb1385c3
-  name: 🇳🇱NL_7|2.9MB/s [高速]
+  name: 🇳🇱NL_7|2.9MB/s [普通]
   network: grpc
   port: 443
   reality-opts:
@@ -144,25 +231,10 @@ proxies:
   udp: true
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇪🇪EE_3|2.9MB/s [高速]
-  network: raw
-  port: 8443
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  server: 31.58.212.76
-  servername: frames.larchstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  xudp: true
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: 🇺🇸 美国 | USA 10 [高速]
+  name: 🇺🇸 美国 | USA 10 [普通]
   network: xhttp
   port: 443
   server: ccccc.88-02.kdns.fr
@@ -175,43 +247,50 @@ proxies:
     host: ccccc.88-02.kdns.fr
     mode: auto
     path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
-- name: 🇵🇱PL_1|2.7MB/s|P002-260618 [0559e2b40cf9] [高速]
-  password: None
-  port: 443
-  server: 151.115.54.133
+- name: 🇳🇱NL_77|5.0MB/s|K001-260618 [0314ff07d8b2] [普通]
+  password: 'null'
+  port: 23856
+  server: 51.159.225.196
   skip-cert-verify: true
-  sub_tag: P002-260618
+  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
-- name: 🇷🇴RO_71|1.8MB/s|R002-260618 [11354267ebab] [高速]
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
+  username: 'null'
+- name: 🇺🇸US_297|663KB/s|R002-260618 [1185d729498d] [普通]
+  port: 8090
+  server: 24.142.229.178
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🇷🇴RO_1|1.8MB/s|R002-260618 [16766d4073c8] [高速]
+- name: 🇭🇷HR_1|741KB/s|R002-260618 [1616bd87aa96] [普通]
+  port: 443
+  server: 154.47.29.174
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_48|1.7MB/s|R002-260618 [16b7d44488cc] [普通]
   port: 9002
-  server: 193.176.84.26
+  server: 193.176.84.31
   skip-cert-verify: true
   sni: www.bing.com
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- name: 🇷🇴RO_94|1.4MB/s|R002-260618 [1c60bd1e9888] [高速]
-  port: 9002
-  server: 193.176.84.35
+- name: 🇸🇪SE_11|653KB/s|R002-260618 [1e78233e9b3a] [普通]
+  port: 443
+  server: 146.70.242.146
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL_161|5.7MB/s|R002-260618 [206e55a559c1] [高速]
+- name: 🇳🇱NL_161|5.7MB/s|R002-260618 [206e55a559c1] [普通]
   password: 'null'
   port: 9002
   server: 84.17.47.126
@@ -221,26 +300,136 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 🇷🇴RO_10|1.8MB/s|R002-260618 [4a5138d3dc84] [高速]
-  password: 'null'
-  port: 9002
-  server: 193.176.84.16
+- name: 🇨🇭CH_28|1.2MB/s [2579f7044e34] [普通]
+  password: ''
+  port: 9443
+  server: 149.88.27.46
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇩🇪DE_13|1.5MB/s|R002-260618 [266849609edd] [普通]
+  port: 8443
+  server: 77.221.136.60
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🇺🇸US_228|830KB/s|P002-260618 [6bccc75a3524] [高速]
-  password: None
+- name: 🇳🇱NL_62|1.0MB/s|R002-260618 [28e6f82e9549] [普通]
+  port: 443
+  server: 185.246.153.28
+  skip-cert-verify: true
+  sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_2|2.4MB/s|R002-260618 [379f30666176] [普通]
   port: 9002
-  server: 138.199.35.209
+  server: 158.173.154.2
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_2|1.5MB/s|R002-260618 [3ab835bbceb4] [普通]
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  sni: www.bing.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL_88|6.0MB/s|R002-260618 [4251bc4d7d7f] [普通]
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇫🇷FR_80|1.9MB/s|K001-260618 [44e893cb0aad] [普通]
+  password: Zn5mR7vA
+  port: 42000
+  server: 144.56.22.78
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: L8wP3kQx
+- name: 🇺🇸US_188|172KB/s|R002-260618 [4832540fa4bc] [普通]
+  port: 443
+  server: 38.28.193.1
+  skip-cert-verify: true
+  sni: 38.28.193.1
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇵🇹PT_1|875KB/s|P002-260618 [49b2871639da] [普通]
+  password: None
+  port: 443
+  server: 149.22.86.14
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- name: 🇷🇴RO_38|1.2MB/s [6de6cd1297d7] [高速]
+- name: 🇹🇭TH_12|549KB/s|R002-260618 [4d7f4c48ed29] [普通]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.245
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: ks878449260d
+- name: 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf] [普通]
+  password: ''
+  port: 8443
+  server: 14.225.71.128
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸US_55|801KB/s|R002-260618 [598978da4bbc] [普通]
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_199|336KB/s|R002-260618 [5f9e954fe312] [普通]
+  port: 443
+  server: 137.175.22.56
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_57|740KB/s|R002-260618 [62cee87d127c] [普通]
+  port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  sni: 176.94.74.21
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_67|636KB/s [681ab62eb83f] [普通]
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_38|1.2MB/s [6de6cd1297d7] [普通]
   port: 9002
   server: 193.176.84.33
   skip-cert-verify: true
@@ -248,16 +437,66 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇮🇱IL_4|1.1MB/s [7954caa808ec] [高速]
-  password: 'null'
+- name: 🇺🇸US_506|629KB/s|R002-260618 [6fc9be775683] [普通]
   port: 443
-  server: 62.90.77.30
+  server: 198.44.135.27
   skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_207|794KB/s|R002-260618 [712a67040d3e] [普通]
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇹🇭TH_23|595KB/s|R002-260618 [76d92b58a2fa] [普通]
+  password: ao3W5ZML
+  port: 42000
+  server: 168.222.8.4
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: JPjarpW3
+- name: 🇺🇸US_175|758KB/s|P002-260618 [7fb6ee20b3bd] [普通]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db] [高速]
+- name: 🇳🇱NL_139|756KB/s|R002-260618 [8283f01b7654] [普通]
+  port: 9443
+  server: 149.36.51.161
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_587|705KB/s|R002-260618 [82bc43fb8ccb] [普通]
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: u_rb1dba2
+- name: 🇳🇴NO_2|965KB/s|P002-260618 [93933fef7ce3] [普通]
+  password: None
+  port: 9443
+  server: 146.70.170.210
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db] [普通]
   password: None
   port: 443
   server: 82.66.235.221
@@ -267,7 +506,7 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 🇺🇸US_157|763KB/s [9ad570cf8a0d] [高速]
+- name: 🇺🇸US_157|763KB/s [9ad570cf8a0d] [普通]
   password: ''
   port: 9002
   server: 138.199.35.205
@@ -276,7 +515,7 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 🇳🇱NL_70|5.3MB/s|R002-260618 [9e1dd33f8c76] [高速]
+- name: 🇳🇱NL_70|5.3MB/s|R002-260618 [9e1dd33f8c76] [普通]
   password: e4b72b531a2d10900519
   port: 443
   server: 82.196.9.7
@@ -286,119 +525,183 @@ proxies:
   type: http
   udp: true
   username: testuser1
-- name: 🇺🇸US_477|798KB/s|R002-260618 [aaf329fea6be] [高速]
-  password: None
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO_26|2.0MB/s|P002-260618 [adaa083b38d5] [高速]
-  password: None
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO_44|2.0MB/s|R002-260618 [b8e109e02989] [高速]
-  port: 9002
-  server: 193.176.84.16
-  skip-cert-verify: true
-  sni: www.bing.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱NL_61|4.3MB/s|R002-260618 [bcf20a2004d6] [高速]
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_468|740KB/s|R002-260618 [d405161e00fc] [高速]
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO_86|1.3MB/s|Z001-260618 [d6a9c7089cd8] [高速]
+- name: 🇷🇴RO_83|1.0MB/s [a070dbe59d38] [普通]
   port: 9002
   server: 193.176.84.40
   skip-cert-verify: true
-  sub_tag: Z001-260618
+  sni: www.bing.com
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_169|791KB/s|R002-260618 [e7d870f81e49] [高速]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.201
+- name: 🇩🇪DE_19|634KB/s|R002-260618 [a4490dd932b1] [普通]
+  port: 443
+  server: 217.92.132.233
   skip-cert-verify: true
-  sni: 138.199.35.201
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🇷🇴RO_52|1.7MB/s|P002-260618 [e850ea8ddd4b] [高速]
-  password: 'null'
+- name: 🇩🇪DE_11|5.4MB/s|R002-260618 [a8379b384075] [普通]
   port: 9002
-  server: 193.176.84.30
+  server: 158.173.154.4
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇲🇽MX_2|139KB/s|R002-260618 [b7d81b4b7ca2] [普通]
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.8
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: Tek2x6av
+- delay: 1801
+  name: 🇷🇴RO_88|1.9MB/s|G001-260618 [bc0c44411289] [普通]
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  sub_tag: G001-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇬🇧GB_23|901KB/s|P002-260618 [bfd3763bfc45] [普通]
+  password: None
+  port: 443
+  server: 84.17.50.193
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_571|87KB/s|R002-260618 [c3d5eeffc341] [普通]
+  port: 443
+  server: 38.28.185.207
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_145|802KB/s|P002-260618 [cc2d161c221c] [普通]
+  password: None
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇪SE_12|706KB/s|P002-260618 [d0e4839081bd] [普通]
+  password: None
+  port: 443
+  server: 146.70.242.130
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f] [普通]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.206
+  skip-cert-verify: true
+  sub_tag: S001-260618
+  type: socks5
+  udp: true
+  username: ks878449260d
+- name: 🇳🇱NL_122|5.2MB/s|P002-260618 [e4e8d92b2a08] [普通]
+  password: 'null'
+  port: 443
+  server: 5.255.118.82
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 🇷🇴RO_69|992KB/s|R002-260618 [f88f51fe15ea] [高速]
-  password: 'null'
-  port: 9002
-  server: 193.176.84.37
+- name: 🇿🇦ZA_3|434KB/s|R002-260618 [e6b436fc95c7] [普通]
+  port: 443
+  server: 197.242.159.23
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
+- name: 🇷🇴RO_5|1.8MB/s|P002-260618 [eb9a3fe188dc] [普通]
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_6|1.2MB/s|R002-260618 [edff0870a0ac] [普通]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  sni: 193.176.84.39
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
   username: 'null'
-- name: 🇺🇸 United States | 🌐 | [BL] [1ba962] [高速]
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 0f0e6a6c-f448-4931-b5a3-0fcdcd6dacec
+- name: 🇲🇽MX_10|424KB/s|R002-260618 [f364ec713648] [普通]
+  password: KsPAxZGn
+  port: 42000
+  server: 94.194.166.52
+  sub_tag: R002-260618
+  type: socks5
   udp: true
+  username: userLRgK
+- name: 🇳🇱NL_82|6.7MB/s|R002-260618 [f5cce65976e8] [普通]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sni: 84.17.47.147
+  sub_tag: R002-260618
   tls: true
-  servername: adheres-scruple.quick-cdn.net
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL] [d42f9a] [高速]
-  type: vless
-  server: ghosts-spasm.quick-cdn.net
-  port: 443
-  uuid: 409f4682-a458-4671-8805-40dfc6978336
+  type: http
   udp: true
+  username: 'null'
+- name: 🇷🇴RO_35|939KB/s|P002-260618 [f85d2e6c6bd6] [普通]
+  password: None
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
-  servername: ghosts-spasm.quick-cdn.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 United States, Marietta | [BL] [8d9c97] [高速]
+  type: http
+  udp: true
+- name: 🇷🇺RU_4|1.1MB/s|K001-260618 [fc9e59fe3115] [普通]
+  password: None
+  port: 1446
+  server: 46.29.166.134
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 🇨🇳CN_1|2.3MB/s_IPV4 [普通]
+  password: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  port: 8742
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.207
+  skip-cert-verify: false
+  tls: false
+  type: wireguard
+- name: 🇺🇸 United States, Marietta | [BL] [8d9c97] [普通]
   type: vless
   server: x9f2.guiming.net
   port: 8443
@@ -412,114 +715,41 @@ proxies:
     path: /d8f3k2m9
     headers:
       Host: x9f2.guiming.net
-- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b [高速]'
-  password: 'null'
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-  username: 'null'
-- cipher: aes-256-gcm
-  name: '[SS] D🔴🇮🇹hos[🤖💬🔮📺]_dokng.com_a7740ab5 [高速]'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  tfo: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[SS] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_544fdd46 [高速]'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  tfo: false
-  type: ss
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_1|1.0MB/s [普通]
-  port: 955
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.100
-  type: wireguard
-  udp: true
-- name: 🇹🇭TH_7|571KB/s|R002-260618 [0e1f17200b32] [普通]
-  password: 1pB7HV6u
-  port: 42000
-  server: 151.246.109.158
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: AJ3d9gJw
-- name: 🇳🇱NL_92|706KB/s|R002-260618 [511bc38da784] [普通]
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  sni: 482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_722|385KB/s|S001-260618 [651b8e8a6ebb] [普通]
-  password: ppyefe3k
+- name: '[OpenRay] 🇮🇩ID-112 [普通]'
+  password: APJ7RmY9
   port: 62000
-  server: 23.230.200.176
-  skip-cert-verify: true
-  sub_tag: S001-260618
+  server: 202.155.99.212
   type: socks5
   udp: true
-  username: u1f0cijj
-- name: 🇺🇸US_371|210KB/s|R002-260618 [b293ec7d21de] [普通]
-  port: 443
-  server: fan.596189.xyz
-  skip-cert-verify: true
-  sni: fan.596189.xyz
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_649|834KB/s|R002-260618 [d131318d91d2] [普通]
-  port: 8090
-  server: 209.148.53.153
-  skip-cert-verify: true
-  sni: 209.148.53.153
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇰🇷KR_39|176KB/s|R002-260618 [0a6e53816663] [普通]
-  port: 1090
-  server: 121.169.46.116
-  type: socks5
-  udp: true
-  username: T2clM0QlM0Q6
-- name: '[OpenRay] 🇺🇸US-296 [普通]'
+  username: gebHTLF6
+- name: '[OpenRay] 🇨🇦CA-257 [普通]'
   port: 1080
-  server: 107.174.30.94
+  server: 159.203.61.169
   type: socks5
   udp: true
-- name: '[OpenRay] 🇺🇸US-595 [普通]'
+- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_12ca5365 [普通]'
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- name: '[SOCKS5] C🟠🇲🇽hos_dokng.com_aff11c5d [普通]'
   password: sZnD8GTz
   port: 42000
   server: 144.225.47.68
+  skip-cert-verify: true
+  tfo: false
   type: socks5
-  udp: true
   username: DJy1T0dt
-- name: '[OpenRay] 🇬🇧GB-196 [普通]'
-  password: lcFa8dTH
-  port: 62000
-  server: 94.194.165.32
-  type: socks5
+- name: 🇮🇪IE_3|768KB/s|R002-260618 [高速]
+  port: 443
+  server: 149.88.96.12
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
-  username: QyVdo5ks
 - alpn:
   - h3
   auth_str: github.com/Alvin9999-newpac/fanqiang
