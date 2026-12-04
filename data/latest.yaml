@@ -1,37 +1,35 @@
 proxies:
-- name: '[265.5ms +/-0ms] http-172.64.69.89'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_528|5.4MB/s [602eec94e97e]
-  password: 'null'
+- name: US_speednode_0027
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🌐 Anycast-IP | 🇬🇧 🇷🇺 | [BL] [fd2dc0]
-  network: ws
+- name: 🇨🇦 加拿大 | CAN
+  server: cdn-411946.poiskfilma.org
   port: 443
-  server: 172.64.148.69
-  servername: senflarelink-node-h4pioc.pages.dev
-  tls: true
   type: vless
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  tls: true
+  servername: cdn-411946.poiskfilma.org
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /assets-sync-7f9dbe2a/
+    host: cdn-411946.poiskfilma.org
+    mode: packet-up
+    sc-max-each-post-bytes: 16384
+    sc-min-posts-interval-ms: 10
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-h4pioc.pages.dev
-    path: /flow=
-- name: 🇺🇸 美国 | USA 5
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL] [3650e8]
+  type: trojan
+  server: ru-1.krugvpn.me
+  port: 2053
+  password: loFIxnzejQ
   udp: true
+  tls: true
+  servername: n1.krugvpn.me
+  alpn:
+  - h2
+  client-fingerprint: ios
