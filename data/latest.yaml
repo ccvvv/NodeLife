@@ -1,35 +1,34 @@
 proxies:
-- name: US_speednode_0027
+- name: 🇩🇪DE_2|3.3MB/s
+  password: 'null'
   port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🇨🇦 加拿大 | CAN
-  server: cdn-411946.poiskfilma.org
+  username: 'null'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2098820729
+  network: tcp
   port: 443
-  type: vless
-  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  server: api.videobereg.cc
+  servername: api.videobereg.cc
   tls: true
-  servername: cdn-411946.poiskfilma.org
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /assets-sync-7f9dbe2a/
-    host: cdn-411946.poiskfilma.org
-    mode: packet-up
-    sc-max-each-post-bytes: 16384
-    sc-min-posts-interval-ms: 10
+  type: vless
   udp: true
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL] [3650e8]
+  uuid: a5848112-56cc-432b-83b5-9f00e2064c4b
+- name: 🇬🇧 United Kingdom, London | [BL] [5816b9]
   type: trojan
   server: ru-1.krugvpn.me
-  port: 2053
+  port: 2095
   password: loFIxnzejQ
   udp: true
   tls: true
   servername: n1.krugvpn.me
   alpn:
   - h2
-  client-fingerprint: ios
+  client-fingerprint: edge
