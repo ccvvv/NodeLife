@@ -1,25 +1,42 @@
 proxies:
-- name: '[317.9ms +/-2ms] http-172.64.69.89'
+- name: 🇺🇸US_6|1.4MB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- type: ss
+  name: 🇮🇹_IT_意大利_IPV4 (4)
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- name: 🇳🇱NL_12|116KB/s|R002-260618
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  sni: 84.17.47.150
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇱🇹 立陶宛 | LTU 2
+  server: 89.40.0.183
   port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   tls: true
-  type: http
-- name: 🇺🇸US_12|2.5MB/s
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_5|1.7MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  tls: true
-  type: http
-  username: 'null'
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
 - name: ❓Other_4|219KB/s|P002-260618
   password: 'null'
   port: 9002
@@ -30,20 +47,6 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇺🇸US_18|3.3MB/s
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇳🇱NL_15|3.5MB/s
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: testuser1
 - client-fingerprint: chrome
   encryption: none
   name: 🇳🇱NL_3|2.2MB/s
@@ -59,10 +62,9 @@ proxies:
   udp: true
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   xudp: true
-- name: 🇷🇴RO_9|2.6MB/s
-  port: 9002
-  server: 193.176.84.36
+- name: 🇻🇳VN_1|1.9MB/s
+  port: 443
+  server: 14.225.71.128
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
