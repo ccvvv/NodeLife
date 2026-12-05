@@ -1,34 +1,68 @@
 proxies:
-- name: 🇩🇪DE_2|3.3MB/s
-  password: 'null'
+- name: '[317.9ms +/-2ms] http-172.64.69.89'
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
+- name: 🇺🇸US_12|2.5MB/s
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸US_5|1.7MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  tls: true
+  type: http
   username: 'null'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2098820729
+- name: ❓Other_4|219KB/s|P002-260618
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 🇺🇸US_18|3.3MB/s
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇳🇱NL_15|3.5MB/s
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: testuser1
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇳🇱NL_3|2.2MB/s
   network: tcp
   port: 443
   reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  server: api.videobereg.cc
-  servername: api.videobereg.cc
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  server: 8d3887t.nl25.h1clayd.shop
+  servername: 8d3887t.nl25.h1clayd.shop
   tls: true
   type: vless
   udp: true
-  uuid: a5848112-56cc-432b-83b5-9f00e2064c4b
-- name: 🇬🇧 United Kingdom, London | [BL] [5816b9]
-  type: trojan
-  server: ru-1.krugvpn.me
-  port: 2095
-  password: loFIxnzejQ
-  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  xudp: true
+- name: 🇷🇴RO_9|2.6MB/s
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
   tls: true
-  servername: n1.krugvpn.me
-  alpn:
-  - h2
-  client-fingerprint: edge
+  type: http
+  udp: true
