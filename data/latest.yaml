@@ -8,63 +8,55 @@ proxies:
   udp: true
   x-toolall-mihomo: true
 - type: ss
-  name: 🇮🇹_IT_意大利_IPV4 (4)
-  server: 202.50.253.45
+  name: 🇮🇹_IT_意大利_IPV4 (5)
+  server: 202.50.253.99
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   tls: false
   skip-cert-verify: false
-- name: 🇳🇱NL_12|116KB/s|R002-260618
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  sni: 84.17.47.150
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇱🇹 立陶宛 | LTU 2
-  server: 89.40.0.183
-  port: 443
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: ❓Other_4|219KB/s|P002-260618
+- name: 🇺🇸US_16|2.8MB/s
   password: 'null'
   port: 9002
-  server: 138.199.35.217
+  server: 138.199.35.209
   skip-cert-verify: true
-  sub_tag: P002-260618
   tls: true
   type: http
   username: 'null'
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇳🇱NL_3|2.2MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  server: 8d3887t.nl25.h1clayd.shop
-  servername: 8d3887t.nl25.h1clayd.shop
+- name: 🇺🇸US_7|1.4MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
   tls: true
-  type: vless
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  xudp: true
-- name: 🇻🇳VN_1|1.9MB/s
-  port: 443
-  server: 14.225.71.128
+  type: http
+  username: 'null'
+- name: 🇺🇸US_18|3.3MB/s [2388ef]
+  password: ''
+  port: 9002
+  server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
+  username: ''
+- name: 🇳🇱 荷兰 | NLD 3
+  network: ws
+  port: 2095
+  server: render.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  ws-opts:
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+    path: /
+    v2ray-http-upgrade: true
+- name: 🇷🇴RO_9|2.6MB/s
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
