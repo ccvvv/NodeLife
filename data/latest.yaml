@@ -1,47 +1,27 @@
 proxies:
-- name: 🇩🇪DE_4|1.1MB/s
+- name: US_speednode_0027
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国_38F5B1
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 104.224.47.81
-  servername: crops-video.download
-  tls: true
-  type: vless
   udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-- name: 🇹🇼TW_4|77KB/s|M001-260618 [e17fb491ae69]
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  sub_tag: M001-260618
+- name: 🇺🇸US_6|2.9MB/s
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 5cf02f416c89
-  name: 🇸🇪SE_6|2.0MB/s
-  network: grpc
+- down: ''
+  fingerprint: ''
+  name: 🇫🇮FI_2|2.3MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
   port: 443
-  reality-opts:
-    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
-    short-id: 4a77484861415543
-  server: f1a8d9g.se5.hopnode.icu
-  servername: f1a8d9g.se5.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  xudp: true
+  server: 138.124.241.81
+  skip-cert-verify: false
+  sni: media.embrofree.org
+  tls: false
+  type: hysteria2
+  up: ''
