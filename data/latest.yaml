@@ -1,82 +1,141 @@
 proxies:
-- name: US_speednode_0027
+- name: 🇩🇪DE_10|3.6MB/s
   port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- flow: xtls-rprx-vision
-  name: vless-2111247276
-  network: tcp
-  port: 443
-  server: 47.77.239.41
-  servername: 47.77.239.41
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-- name: 🇺🇸US_5|293KB/s|P002-260618 [c3059253814a]
-  password: 'null'
+- name: 🇺🇸US_18|127KB/s|R002-260618
+  password: None
   port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸US_5|225KB/s|R002-260618
-  port: 9002
-  server: 138.199.35.198
+  server: 138.199.35.195
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_1|3.0MB/s
-  network: tcp
+- name: 🇺🇸US_12|3.2MB/s
+  password: ''
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸US_10|3.3MB/s
+  password: ''
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸US_17|2.1MB/s
+  password: 9p27ahf20ga4
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-31.204.24.222
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_1|396KB/s|A004-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  name: 🇸🇪SE_4|1.3MB/s
   port: 443
   reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  sni: 6d0d3ct.se5.h1clayd.shop
   tls: true
   type: vless
   udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-- name: '[OpenRay] 🌐XX-914'
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 🇮🇱 以色列 | ISR
+  server: 196.242.10.64
+  port: 443
   type: vless
-  server: cdn.crackerbinam.org
-  port: 2083
-  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
-  udp: true
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   tls: true
-  servername: cdn.crackerbinam.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /connect-a7b2
-    headers:
-      Host: cdn.crackerbinam.org
-- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_e42a580a'
-  server: 193.176.84.39
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
+    short-id: f29a40c384d08fe7
+  servername: 805c0et.il1.safetunn.shop
+  client-fingerprint: firefox
+  network: tcp
+- name: 🇨🇭 瑞士 | CHE 2
+  server: 6484e3g.ch3.nodegate.club
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: f385d1e19e771e35
+  servername: 6484e3g.ch3.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: fbc9077ac9ef
+  udp: true
+- name: 🇷🇴RO_2|3.3MB/s
   port: 9002
-  type: http
+  server: 193.176.84.39
+  skip-cert-verify: true
   tls: true
+  type: http
+- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881'
+  port: 9002
+  server: 193.176.84.25
   skip-cert-verify: true
   tfo: false
-- name: 🇲🇾 马来西亚 | MYS 3
+  tls: true
+  type: http
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - www.tno.nl
+    path:
+    - /
+  name: 🇫🇮FI_1|3.3MB/s
+  network: http
+  port: 8880
+  server: free3.familysharing.ir
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: daac0f43-53d2-e217-033e-3c31ac69a99c
+  xudp: true
+- name: 🇺🇸US_6|258KB/s|P002-260618
+  password: None
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇲🇾 马来西亚 | MYS 5
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 179.43.156.121
+  server: 46.250.244.12
   skip-cert-verify: true
   sni: 44-ml-2.ccc4vortex.top
   type: trojan
@@ -85,117 +144,20 @@ proxies:
     headers:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
-- name: 🇺🇸 美国 | USA 9
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 131.196.254.151
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 🌐 Anycast-IP | 🇬🇧 | [BL]
-  type: trojan
-  server: 159.194.246.98
-  port: 2095
-  password: 5GLNLmNZFM
-  udp: true
-  tls: true
-  servername: 159.194.246.98
-  alpn:
-  - h2
-  client-fingerprint: ios
 - type: ss
-  name: 🇮🇹_IT_意大利_IPV4 (4)
-  server: 202.50.253.45
+  name: 🇮🇹_IT_意大利_IPV4 (3)
+  server: 202.50.253.54
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   tls: false
   skip-cert-verify: false
-- name: 🇳🇱NL_79|2.7MB/s|R002-260618 [f955e95e696e]
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  sub_tag: R002-260618
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4 (2)
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
   tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_2|93KB/s|P002-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.196
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
   skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 🇺🇸US_11|3.1MB/s
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_3|91KB/s|P002-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: 🇺🇸US_30|296KB/s|B007-260618
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  sub_tag: B007-260618
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  xudp: true
-  packet-encoding: xudp
-- name: ❓Other_12|227KB/s|R002-260618
-  port: 8443
-  server: 45.145.72.122
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 3
-  network: ws
-  port: 2095
-  server: render.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  ws-opts:
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
-    path: /
-    v2ray-http-upgrade: true
-- name: ❓Other_8|225KB/s|P002-260618
-  password: None
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
