@@ -1,58 +1,33 @@
 proxies:
-- client-fingerprint: chrome
-  name: 🇭🇰HK_2|1.3MB/s
-  password: 2902c46c8493
+- name: 🇩🇪DE_4|1.1MB/s
   port: 443
-  server: ibsdsf.df6h451rh.xin
-  servername: docs.microsoft.com
+  server: 172.64.68.89
   skip-cert-verify: true
-  sni: docs.microsoft.com
   tls: true
-  type: anytls
-  udp: true
-- name: 🇺🇸 United States | 🌐 | [BL]
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: b9f1fce4-3d74-4933-ab81-f8073224a016
-  udp: true
-  tls: true
-  servername: piracy-android.video-streams.org
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇮🇱 以色列 | ISR
-  server: 196.242.10.64
-  port: 443
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
+  type: http
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
+  name: 美国_38F5B1
+  port: 443
   reality-opts:
-    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
-    short-id: f29a40c384d08fe7
-  servername: 805c0et.il1.safetunn.shop
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇷🇴RO_7|1.3MB/s
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  sni: www.bing.com
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.224.47.81
+  servername: crops-video.download
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+- name: 🇹🇼TW_4|77KB/s|M001-260618 [e17fb491ae69]
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  sub_tag: M001-260618
   tls: true
   type: http
-- name: 🇷🇴RO_4|3.4MB/s
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - client-fingerprint: firefox
   encryption: none
   grpc-opts:
@@ -70,12 +45,3 @@ proxies:
   udp: true
   uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
   xudp: true
-- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🎵]_dokng.com_cf95381b'
-  password: 'null'
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-  username: 'null'
