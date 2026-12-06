@@ -14,37 +14,81 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_12|3.2MB/s
-  password: ''
+- name: 🇺🇸US_7|2.3MB/s
   port: 9002
-  server: 138.199.35.220
+  server: 138.199.35.212
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- name: 🇺🇸US_10|3.3MB/s
-  password: ''
-  port: 8443
-  server: 45.150.164.18
-  skip-cert-verify: true
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸 United States | 🌐 | [BL]
+  type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: b9f1fce4-3d74-4933-ab81-f8073224a016
+  udp: true
   tls: true
-  type: http
-  username: ''
-- name: 🇺🇸US_17|2.1MB/s
-  password: 9p27ahf20ga4
+  servername: piracy-android.video-streams.org
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: 🇺🇸US_12|2.9MB/s
+  password: 8ad5eunh3y35
   port: 44445
   server: brd.superproxy.io
   skip-cert-verify: true
   tls: true
   type: http
-  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-31.204.24.222
+  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-31.204.22.93
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|396KB/s|A004-260618
+  name: 🇮🇹IT_2|96KB/s|A004-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.63
+  server: 202.50.253.81
   sub_tag: A004-260618
   type: ss
+  udp: true
+- name: Igareck Node 004 | 🇫🇷 France， Roubaix | 🌐 | [BL]
+  type: vless
+  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  network: tcp
+- name: '[526.0ms +/-0ms] 4Kian-22c02aea36'
+  server: 144.31.4.91
+  port: 443
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pl2.nfnpx.online
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: 🇳🇱NL_4|346KB/s|R002-260618
+  port: 443
+  server: 51.158.243.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
 - client-fingerprint: firefox
   name: 🇸🇪SE_4|1.3MB/s
@@ -60,90 +104,71 @@ proxies:
   type: vless
   udp: true
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 🇮🇱 以色列 | ISR
-  server: 196.242.10.64
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇷🇺RU_2|2.4MB/s
+  network: xhttp
   port: 443
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  server: 48.102.213.255
+  servername: ru1.meowcat.me
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
-    short-id: f29a40c384d08fe7
-  servername: 805c0et.il1.safetunn.shop
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇭 瑞士 | CHE 2
-  server: 6484e3g.ch3.nodegate.club
-  port: 443
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  tls: true
-  reality-opts:
-    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
-    short-id: f385d1e19e771e35
-  servername: 6484e3g.ch3.nodegate.club
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: fbc9077ac9ef
   udp: true
-- name: 🇷🇴RO_2|3.3MB/s
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  xudp: true
+- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b'
+  password: 'null'
   port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881'
-  port: 9002
-  server: 193.176.84.25
+  server: 193.176.84.31
   skip-cert-verify: true
   tfo: false
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇷🇴RO_8|2.6MB/s
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
 - alpn:
   - ''
   alterId: '0'
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - www.tno.nl
-    path:
-    - /
-  name: 🇫🇮FI_1|3.3MB/s
-  network: http
-  port: 8880
-  server: free3.familysharing.ir
+  name: 🇩🇪DE_4|2.5MB/s
+  network: tcp
+  port: 10443
+  server: farsh.barfobaroon.ir
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: daac0f43-53d2-e217-033e-3c31ac69a99c
+  uuid: 93167556-bd88-4571-90c3-71e31d7a3bc9
   xudp: true
-- name: 🇺🇸US_6|258KB/s|P002-260618
+- name: 🇺🇸US_3|109KB/s|P002-260618
   password: None
   port: 9002
-  server: 138.199.35.197
+  server: 138.199.35.212
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- name: 🇲🇾 马来西亚 | MYS 5
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: ❓Other_6|344KB/s|R002-260618
   port: 443
-  server: 46.250.244.12
+  server: 213.109.163.119
   skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
 - type: ss
   name: 🇮🇹_IT_意大利_IPV4 (3)
   server: 202.50.253.54
@@ -152,12 +177,3 @@ proxies:
   cipher: aes-256-gcm
   tls: false
   skip-cert-verify: false
-- type: anytls
-  name: 🇭🇰_HK_香港_IPV4 (2)
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: true
