@@ -1,73 +1,109 @@
 proxies:
-- name: US_speednode_0027
+- name: 🇩🇪DE_5|4.2MB/s
   port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
+- cipher: aes-256-cfb
+  name: shadowsocks-2120168865
+  password: amazonskr05
+  port: 443
+  server: 47.250.37.244
+  type: ss
   udp: true
-- name: 🇺🇸US_6|2.9MB/s
-  port: 8443
-  server: 45.150.164.18
-  skip-cert-verify: true
+- name: 🇳🇱 荷兰 | NLD
+  server: 164.5.225.125
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   tls: true
-  type: http
-- name: 🇫🇷FR_8|360KB/s|R002-260618
-  port: 8090
-  server: 80.124.109.22
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2115525270
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
   network: tcp
+  udp: true
+- name: '[HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69'
+  server: 138.199.35.200
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[SS] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_25decbaa'
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tfo: false
+- name: '[SS] D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_a7740ab5'
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  tfo: false
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_5|260KB/s|B007-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '[HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df2b9dfe'
+  server: 138.199.35.201
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0'
+  server: 84.17.47.148
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇪🇸ES_1|1.4MB/s
   port: 25661
   reality-opts:
     public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
     short-id: 515609a16c7e755d
   server: 196.196.149.13
   servername: drive-spain.peregrine-sub.net
+  skip-cert-verify: false
+  sni: drive-spain.peregrine-sub.net
   tls: true
   type: vless
   udp: true
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-- name: 🇷🇴RO_3|418KB/s|R002-260618
+- name: 🇷🇴RO_3|2.8MB/s
   password: 'null'
   port: 9002
-  server: 193.176.84.38
+  server: 193.176.84.35
   skip-cert-verify: true
-  sni: 193.176.84.38
-  sub_tag: R002-260618
+  sni: 193.176.84.35
   tls: true
   type: http
   username: 'null'
-  udp: true
-- name: 🇷🇴RO_11|2.9MB/s
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- client-fingerprint: safari
-  name: 🇫🇮FI_3|2.2MB/s
-  network: xhttp
-  port: 8443
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 美国_38F5B1
+  port: 443
   reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  server: r9.pythonmakemigreat.wiki
-  servername: stream.study.golangwikito.cfd
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.224.47.81
+  servername: crops-video.download
   tls: true
   type: vless
   udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
