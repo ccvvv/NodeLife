@@ -1,92 +1,14 @@
 proxies:
-- name: 🇩🇪DE_2|1.1MB/s
+- name: 🇩🇪DE_3|3.6MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
-  grpc-opts:
-    grpc-service-name: syncae60ad36af601694e92bafad
-  name: 🇫🇮FI_1|1.1MB/s
-  network: grpc
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_6|1.6MB/s
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   port: 443
-  server: 5.222.59.141
-  servername: forall.proasist.cl
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
-  xudp: true
-- name: '[SS] D🔴🇮🇹hos[🤖💬🔮📺]_dokng.com_92c172b4'
-  server: 202.50.253.45
-  port: 19999
+  server: 3.10.180.146
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  tfo: false
-- name: ❓Other_35|155KB/s|R002-260618
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
   udp: true
-- name: 🇳🇱NL_10|2.3MB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: ❓Other_34|209KB/s|R002-260618
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  sni: 84.17.47.148
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908'
-  server: 84.17.47.146
-  port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: 🇫🇷FR_7|166KB/s|R002-260618
-  port: 8081
-  server: 31.32.19.111
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO_2|220KB/s|R002-260618
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  sni: www.bing.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO_3|2.8MB/s
-  password: 'null'
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  sni: 193.176.84.35
-  tls: true
-  type: http
-  username: 'null'
