@@ -1,19 +1,26 @@
 proxies:
-- name: US_speednode_0027
+- name: 🇩🇪DE_2|1.1MB/s
   port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
+  grpc-opts:
+    grpc-service-name: syncae60ad36af601694e92bafad
+  name: 🇫🇮FI_1|1.1MB/s
+  network: grpc
+  port: 443
+  server: 5.222.59.141
+  servername: forall.proasist.cl
+  tls: true
+  type: vless
   udp: true
-- name: 🇫🇷 法国 | FRA 2
-  password: dongtaiwang.com
-  port: 23550
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
+  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+  xudp: true
 - name: '[SS] D🔴🇮🇹hos[🤖💬🔮📺]_dokng.com_92c172b4'
   server: 202.50.253.45
   port: 19999
@@ -21,20 +28,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   tfo: false
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇫🇷FR_7|4.2MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 9.247.23.186
-  servername: crops-video.download
+- name: ❓Other_35|155KB/s|R002-260618
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  xudp: true
 - name: 🇳🇱NL_10|2.3MB/s
   password: 'null'
   port: 9002
@@ -63,10 +64,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   tfo: false
-- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703'
-  server: 193.176.84.37
-  port: 9002
-  type: http
-  tls: true
+- name: 🇫🇷FR_7|166KB/s|R002-260618
+  port: 8081
+  server: 31.32.19.111
   skip-cert-verify: true
-  tfo: false
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_2|220KB/s|R002-260618
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sni: www.bing.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇴RO_3|2.8MB/s
+  password: 'null'
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: 193.176.84.35
+  tls: true
+  type: http
+  username: 'null'
