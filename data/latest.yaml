@@ -5,10 +5,27 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_6|1.6MB/s
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇯🇵 日本 | JPN 2 [b4b0fd]
+  server: 23.175.24.62
   port: 443
-  server: 3.10.180.146
-  type: ss
+  type: vless
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  servername: www.apple.com
+  client-fingerprint: safari
+  network: tcp
+  udp: true
+- name: 🇳🇱NL_11|587KB/s|P002-260618
+  password: 'null'
+  port: 443
+  server: 5.255.118.82
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
   udp: true
