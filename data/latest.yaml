@@ -1,26 +1,28 @@
 proxies:
-- name: 🇫🇷FR_1|142KB/s|R002-260618
-  port: 443
-  server: 84.235.228.156
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_1|228KB/s|A001-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  sub_tag: A001-260618
+  type: ss
   udp: true
-- name: 🇷🇴RO_5|230KB/s|R002-260618
-  password: 'null'
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_7|133KB/s|A001-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- name: 🇷🇴RO_7|182KB/s|R002-260618
+  password: ''
   port: 9002
-  server: 193.176.84.31
+  server: 193.176.84.27
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
-  username: 'null'
   udp: true
-- name: hysteria2-2073819437
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
+  username: ''
+  x-toolall-mihomo: true
