@@ -7,14 +7,17 @@ proxies:
   sub_tag: A001-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_7|133KB/s|A001-260618
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  sub_tag: A001-260618
-  type: ss
+- name: 🇺🇸US_51|113KB/s|R002-260618
+  password: ''
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
+  username: ''
+  x-toolall-mihomo: true
 - name: 🇷🇴RO_7|182KB/s|R002-260618
   password: ''
   port: 9002
