@@ -1,31 +1,51 @@
 proxies:
+- name: 意大利 - 米兰 - 3
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  delay: 607
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|228KB/s|A001-260618
+  name: 意大利 - 米兰 - 5
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.36
+  server: 202.50.253.72
+  type: ss
+  udp: true
+  delay: 574
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_6|2.2MB/s|A001-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
   sub_tag: A001-260618
   type: ss
   udp: true
-- name: 🇺🇸US_51|113KB/s|R002-260618
-  password: ''
+- name: 🇺🇸US_256|114KB/s|R002-260618
+  port: 8090
+  server: 50.184.176.222
+  skip-cert-verify: true
+  sni: 50.184.176.222
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_52|143KB/s|R002-260618
   port: 9002
-  server: 138.199.35.197
+  server: 138.199.35.201
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: ''
   x-toolall-mihomo: true
-- name: 🇷🇴RO_7|182KB/s|R002-260618
-  password: ''
-  port: 9002
-  server: 193.176.84.27
+- name: 🇩🇪 德国 | DEU [ff199b]
+  server: 188.225.38.181
+  port: 443
+  type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  auth: 0xJ5rAQVkpnQxcwec26DWh
+  sni: www.godotengine.org
   skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
   udp: true
-  username: ''
-  x-toolall-mihomo: true
