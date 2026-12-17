@@ -10,109 +10,147 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 8
+  down: 20
+  name: 🇺🇸 美国 | USA 11
   port: 20022
   protocol: udp
-  server: 137.175.82.44
+  server: 137.175.82.42
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   udp: true
-  up: 11
-- name: 🇳🇱NL_22|3.5MB/s
+  up: 20
+- name: 🇳🇱NL_26|678KB/s|P002-260618
   password: 'null'
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 🇷🇴RO_11|709KB/s|R002-260618
-  password: 'null'
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: ❓Other_66|160KB/s|R002-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: ❓Other_106|114KB/s|R002-260618
   port: 443
-  server: 202.85.53.25
+  server: 185.140.209.235
   skip-cert-verify: true
-  sub_tag: R002-260618
+  sub_tag: P002-260618
   tls: true
   type: http
+  username: 'null'
   udp: true
-- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_0dc67707'
-  server: 84.17.47.147
+- name: 🇷🇴RO_13|770KB/s
   port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69'
-  server: 138.199.35.200
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[HTTPS] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_0096a463'
-  server: 138.199.35.201
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[HTTPS] D🔴🇵🇱hos[🤖💬🔮🧩]_dokng.com_a813cd34'
-  server: 151.115.54.133
-  port: 443
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[Hysteria] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_e984258f'
-  server: 62.210.70.191
-  port: 24667
-  type: hysteria
-  protocol: udp
-  up: 11 Mbps
-  up-speed: 11
-  down: 55 Mbps
-  down-speed: 55
-  auth-str: dongtaiwang.com
-  auth: ZG9uZ3RhaXdhbmcuY29t
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  tfo: false
-- name: 🇷🇴RO_1|142KB/s
-  port: 9002
-  server: 193.176.84.34
+  server: 193.176.84.25
   skip-cert-verify: true
   sni: www.bing.com
   tls: true
   type: http
   udp: true
+- name: 🇷🇴RO_23|735KB/s|R002-260618
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e8f6a5d5'
+  server: 84.17.47.124
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6da23428'
+  server: 84.17.47.149
+  port: 9002
+  type: http
+  password: None
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_ee888bf4'
+  server: 193.176.84.24
+  port: 9002
+  type: http
+  password: None
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_59f9b547'
+  server: 193.176.84.33
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_eabfcca3'
+  server: 84.17.47.124
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0ac84e71'
+  server: 193.176.84.30
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: 🇳🇱 荷兰 | NLD 5 [98aa91]
+  server: 79.182.72.116
+  port: 443
+  type: vless
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  tls: true
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
+  servername: 4cbbbbt.nl28.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇷🇴RO_4|104KB/s|R002-260618
+  password: 'null'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2170116064
+  network: tcp
+  port: 11371
+  server: 178.93.212.159
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2170116058
+  network: tcp
+  port: 1270
+  server: 178.93.212.170
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2170064712
+  network: tcp
+  port: 1270
+  server: 178.93.212.152
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: vmess-2170194580
@@ -127,10 +165,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: ❓Other_87|103KB/s|A004-260618
-  network: tcp
-  port: 11371
-  server: 178.93.212.132
+  name: 🇨🇦CA_13|769KB/s|A004-260618
+  network: raw
+  port: 1270
+  server: 178.93.212.161
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -140,91 +178,264 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 新加坡 - 新加坡 - 1
-  server: 43.160.158.197
-  type: ss
-  country: 🇨🇳CN
-  port: 18888
-  password: 4b6bc6ca5a8dc860
-  cipher: chacha20-ietf-poly1305
-  delay: 197
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  name: 美国_加州_05
+  port: 20022
+  protocol: udp
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 20 Mbps
 - alterId: 0
   cipher: auto
-  name: vmess-2170194545
+  name: 加拿大 - 多伦多 - 19
   network: raw
-  port: 11371
-  server: 178.93.212.159
+  port: 1270
+  server: 178.93.212.107
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇦 加拿大 | CAN
-  server: 178.93.212.170
-  port: 1270
+  delay: 2101
+- alterId: 0
+  cipher: auto
+  name: 加拿大 - 多伦多 - 4
+  network: tcp
+  port: 11371
+  server: 178.93.212.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
   type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 883
+- name: 🇺🇸US_27|161KB/s|R002-260618
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sni: 138.199.35.217
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_13|145KB/s|A004-260618
+  network: tcp
+  port: 1270
+  server: 178.93.212.161
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: ❓Other_43|158KB/s|A004-260618
+  network: raw
+  port: 11371
+  server: 178.93.212.78
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: Igareck Node 065 | 🇩🇪 Germany， Frankfurt am Main | [BL]
+  type: vmess
+  server: 64.204.147.150
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  udp: true
   tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇩🇪 德国 | DEU 5
-  server: 152.233.20.225
-  port: 1270
+- name: 🇸🇬SG_6|157KB/s|R002-260618
+  port: 8443
+  server: 66.42.49.247
+  skip-cert-verify: true
+  sni: 66.42.49.247
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2173690049
+  network: tcp
+  port: 11371
+  server: 173.232.182.123
+  servername: ''
+  skip-cert-verify: true
+  tls: true
   type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: UN - UN391 - udptoos.com
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  udp: true
   tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇬🇧 英国_121623398 M63
+- name: UN - UN397 - udptoos.com
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: UN - UN401 - udptoos.com
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: UN - UN409 - udptoos.com
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: UN - UN424 - udptoos.com
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909813
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.126.194.27
   type: ss
-  server: 82.153.233.45
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909826
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909889
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.176.109
+  type: ss
+  udp: true
+- name: 🇧🇪 比利时 | BEL 2
+  server: 82.152.192.31
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 美国 | USA 22 [3143ca]
+  server: 169.197.141.121
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇭_柬埔寨
+  type: ss
+  server: 164.37.216.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2170116062
+  name: vmess-2175754216
   network: tcp
-  port: 11371
-  server: 178.93.212.114
+  port: 1270
+  server: 178.93.212.188
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ❓Other_65|167KB/s|R002-260618
+- name: 🇳🇱NL_52|760KB/s|K001-260618
+  password: 'null'
   port: 9002
-  server: 138.199.35.205
+  server: 84.17.47.148
   skip-cert-verify: true
-  sub_tag: R002-260618
+  sub_tag: K001-260618
   tls: true
   type: http
+  username: 'null'
   udp: true
-- name: '[515.1ms +/-2ms] http-84.17.47.149'
-  server: 84.17.47.149
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 德国_黑森州_02
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 153.56.230.6
-  servername: 0592efg.us8.h1clayd.click
-  tls: true
+- name: 以色列 - 特拉维夫 - 1
+  server: 79.176.255.9
+  type: ss
+  country: 🇮🇱IL
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 604
+- name: 🇩🇪 德国 | DEU 4
+  server: 82.153.62.88
+  port: 52014
   type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🇩🇪 德国 | DEU 6
+  server: 79.127.141.119
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
