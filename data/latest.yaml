@@ -1,35 +1,43 @@
 proxies:
-- name: 🇷🇴RO_11|324KB/s
-  port: 9002
-  server: 193.176.84.33
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_8|1.2MB/s
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.20
+  servername: www.bing.com
   skip-cert-verify: true
   sni: www.bing.com
   tls: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- name: 🇷🇴RO_8|325KB/s|R002-260618
+  password: ''
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
   type: http
   udp: true
-- alterId: 0
+  username: ''
+  x-toolall-mihomo: true
+- alterId: '0'
   cipher: auto
-  name: United States_None_vmess_10248
-  port: 11371
-  server: 76.9.109.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2197299905
+  name: 🇩🇪DE_9|1.9MB/s
   network: tcp
   port: 1270
-  server: 158.173.6.208
+  server: 64.204.147.197
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_6|1.2MB/s
@@ -53,6 +61,14 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
+- name: 🇺🇸US_10|3.1MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: 🇺🇸US_12|3.3MB/s
   port: 9002
   server: 138.199.35.200
@@ -69,34 +85,32 @@ proxies:
   tls: true
   type: http
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1748|3.7MB/s|C001-260618
+  name: 🇩🇪DE_118|556KB/s|C001-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.122.130.18
+  server: 151.242.31.81
   sub_tag: C001-260618
   type: ss
   udp: true
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇺🇸US_1756|1.3MB/s|M003-260806
-  network: tcp
-  port: 1270
-  server: 40.27.216.35
-  skip-cert-verify: false
-  sub_tag: M003-260806
+  name: 🇺🇸US_1747|3.4MB/s|C001-260618
+  port: 11371
+  server: 185.122.130.15
+  skip-cert-verify: true
+  sub_tag: C001-260618
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
+  network: tcp
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_212|1.0MB/s|K001-260618
+  name: 🇺🇸US_1788|3.4MB/s|K001-260618
   network: tcp
-  port: 1270
-  server: 178.93.212.8
+  port: 11371
+  server: 185.122.130.15
   skip-cert-verify: false
   sub_tag: K001-260618
   tls: true
@@ -106,22 +120,31 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_215|1.2MB/s|P002-260618
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.198
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_1806|1.5MB/s|P002-260618
+  port: 1270
+  server: 76.9.109.8
+  skip-cert-verify: true
   sub_tag: P002-260618
-  type: ss
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-- cipher: aes-256-gcm
-  name: 🇲🇽MX_14|1.2MB/s|P002-260618
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.27
-  sub_tag: P002-260618
-  type: ss
+  network: tcp
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2206892218
+  network: tcp
+  port: 11371
+  server: 185.122.130.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: vmess-2200844762
@@ -134,85 +157,81 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: shadowsocks-2206727266
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.18
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2205459706
-  network: tcp
+  name: 🇺🇸US_2|2.1MB/s
   port: 1270
-  server: 173.232.182.53
+  server: 76.9.109.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇩🇪DE_3|2.5MB/s
-  port: 1270
-  server: 151.242.31.53
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪DE_15|3.6MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_18|1.0MB/s [037164]
-  network: tcp
-  port: 11371
-  server: 151.242.31.87
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_18|1.0MB/s
+  name: 🇩🇪DE_11|1.1MB/s
   network: tcp
   port: 11371
   server: 151.242.31.87
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- name: 🇷🇴RO_2|1.4MB/s
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 10
+  name: 🇩🇪 德国 | DEU 5
   port: 1270
-  server: 64.204.147.17
+  server: 151.242.31.179
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ProxyPool | 🇬🇧 英国 | GBR
-  server: 185.122.130.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: UN - UN344 - udptoos.com
-  type: vmess
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 15
+  port: 1270
   server: 40.27.216.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ProxyPool | 🇩🇪 德国 | DEU 10
+  server: 64.204.147.189
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国_1222065806 M48
+  type: ss
+  server: 76.9.109.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: UN - UN296 - udptoos.com
+  type: vmess
+  server: 173.232.182.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -220,9 +239,19 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: UN - UN365 - udptoos.com
+- name: UN - UN308 - udptoos.com
   type: vmess
-  server: 173.232.182.114
+  server: 151.242.31.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: UN - UN327 - udptoos.com
+  type: vmess
+  server: 202.50.253.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -230,30 +259,29 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: UN - UN375 - udptoos.com
-  type: ss
-  server: 151.242.31.180
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: UN - UN368 - udptoos.com
+  type: vmess
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇺🇸US_1702|7.7MB/s|P002-260618
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  sub_tag: P002-260618
   tls: true
-  type: http
+  servername: xmfhlpy.com
+- name: UN - UN378 - udptoos.com
+  type: vmess
+  server: 64.204.147.249
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_23|1.6MB/s
-  port: 25672
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇹🇭TH_1|1.5MB/s
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  type: socks5
+  username: ks878449260d
