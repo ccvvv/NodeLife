@@ -1,13 +1,1 @@
-proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2200844762
-  network: tcp
-  port: 1270
-  server: 158.173.6.208
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+proxies: []
