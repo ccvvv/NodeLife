@@ -6,53 +6,71 @@ proxies:
   server: 18.170.86.246
   type: ss
   udp: true
-- name: '[21.3 MB/s] [HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_4b2bbcd9'
-  server: 193.176.84.24
-  port: 9002
-  type: http
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[32.9 MB/s] vless-2212380148'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.43.206.79
+  servername: cloudflare.com
   tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[15.2 MB/s] [HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6add0bf2'
-  server: 193.176.84.35
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '[31.7 MB/s] DK_speednode_0004'
   port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[15.2 MB/s] [HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b'
-  server: 193.176.84.27
-  port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[11.8 MB/s] DK_speednode_0006'
-  port: 9002
-  server: 158.173.154.5
+  server: 158.173.154.1
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[10.5 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_1509a4fc'
-  server: 138.199.35.217
-  port: 9002
-  type: http
-  username: 'null'
+- name: '[13.8 MB/s] 🇺🇸US_2304|8.0MB/s|R002-260618'
   password: 'null'
-  tls: true
-  skip-cert-verify: true
-  tfo: false
-- name: '[8.7 MB/s] 🇺🇸US_26|8.2MB/s|R002-260618'
   port: 9002
-  server: 138.199.35.196
+  server: 138.199.35.218
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
+  username: 'null'
+- name: '[13.3 MB/s] 🇺🇸US_234|6.1MB/s|R002-260618'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sni: 138.199.35.215
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[12.5 MB/s] [HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881'
+  server: 193.176.84.25
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[9.4 MB/s] 🇺🇸US_59|8.0MB/s|R002-260618'
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[8.4 MB/s] [HTTPS] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5'
+  server: 154.26.138.216
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+  tfo: false
 - name: '[6.1 MB/s] [Hysteria] U⚪🇫🇷ukn[🤖💬🔮🧩]_dokng.com_9e1f9abb'
   server: 62.210.124.132
   port: 24667
@@ -68,8 +86,8 @@ proxies:
   alpn:
   - h3
   tfo: false
-- name: '[4.3 MB/s] 🇺🇸US_194|8.3MB/s|R002-260618'
-  password: None
+- name: '[3.4 MB/s] 🇺🇸US_61|5.9MB/s|R002-260618'
+  password: 'null'
   port: 9002
   server: 138.199.35.216
   skip-cert-verify: true
@@ -78,58 +96,22 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: '[3.6 MB/s] 🇺🇸US_203|8.5MB/s|R002-260618'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  sub_tag: R002-260618
+- name: '[2.9 MB/s] [VLESS] A🟢🇱🇹res[🤖💬🔮🎵]_dokng.com_3a457680'
+  server: 45.15.179.54
+  port: 443
+  type: vless
   tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: '[2.8 MB/s] DK_speednode_0005'
-  password: None
-  port: 9002
-  server: 158.173.154.4
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  servername: bdc5a0t.lt4.h1clayd.click
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  client-fingerprint: chrome
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[2.4 MB/s] [Hysteria] A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_c77efe76'
-  server: 204.202.24.21
-  port: 35678
-  type: hysteria
-  up: 20 Mbps
-  up-speed: 20
-  down: 20 Mbps
-  down-speed: 20
-  auth-str: dongtaiwang.com
-  auth: ZG9uZ3RhaXdhbmcuY29t
-  skip-cert-verify: true
-  alpn:
-  - h3
   tfo: false
-- name: '[2.4 MB/s] [Hysteria] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_a5983cf6 [cd8425]'
-  server: 62.210.70.191
-  port: 33221
-  type: hysteria
-  protocol: udp
-  up: 11 Mbps
-  up-speed: 20
-  down: 55 Mbps
-  down-speed: 20
-  auth-str: dongtaiwang.com
-  auth: ZG9uZ3RhaXdhbmcuY29t
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  tfo: false
-- name: '[2.3 MB/s] [Hysteria] D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_dce9e7db'
-  server: 137.175.82.42
-  port: 25671
+- name: '[2.4 MB/s] [Hysteria] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0de7dbf'
+  server: 137.175.82.43
+  port: 25672
   type: hysteria
   up: 11 Mbps
   up-speed: 11
@@ -142,18 +124,60 @@ proxies:
   alpn:
   - h3
   tfo: false
-- name: '[1.6 MB/s] [VLESS] A🟢🇱🇹res[💬🔮🎮✈️]_dokng.com_dac9e904'
-  server: 45.15.179.54
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: '[2.4 MB/s] 🇫🇷 法国 | FRA'
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  type: hysteria
+  up: 11
+- name: '[2.1 MB/s] [Hysteria] D🔴🇺🇸hos[🤖🔮🧩🎵]_dokng.com_1efa26fc'
+  server: 137.175.82.41
+  port: 25672
+  type: hysteria
+  up: 11 Mbps
+  up-speed: 11
+  down: 55 Mbps
+  down-speed: 55
+  auth-str: dongtaiwang.com
+  auth: ZG9uZ3RhaXdhbmcuY29t
+  skip-cert-verify: true
+  alpn:
+  - h3
+  tfo: false
+- name: '[1.5 MB/s] [VLESS] C🟠🇸🇪hos[🤖💬🔮🎮]_dokng.com_4e61d565'
+  server: 196.196.148.227
   port: 443
   type: vless
   tls: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  servername: bdc5a0t.lt4.h1clayd.click
+  packet-encoding: xudp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  servername: 6d0d3ct.se5.h1clayd.shop
+  flow: ''
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  client-fingerprint: firefox
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  client-fingerprint: chrome
   skip-cert-verify: true
+  tfo: false
+- name: '[Hysteria] D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_44dc4b90'
+  server: 137.175.82.41
+  port: 20022
+  type: hysteria
+  up: 11 Mbps
+  up-speed: 11
+  down: 55 Mbps
+  down-speed: 55
+  auth-str: dongtaiwang.com
+  auth: ZG9uZ3RhaXdhbmcuY29t
+  skip-cert-verify: true
+  alpn:
+  - h3
   tfo: false
 - alterId: 0
   cipher: auto
