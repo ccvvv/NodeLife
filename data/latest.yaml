@@ -17,16 +17,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[9.9 MB/s] 🇺🇸US_108|8.4MB/s|R002-260618'
-  password: 'null'
+- name: '[9.4 MB/s] 🇺🇸US_59|8.0MB/s|R002-260618'
+  password: ''
   port: 9002
-  server: 138.199.35.220
+  server: 138.199.35.212
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
-  username: 'null'
   udp: true
+  username: ''
+  x-toolall-mihomo: true
 - name: '[8.4 MB/s] [HTTPS] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5'
   server: 154.26.138.216
   port: 443
@@ -34,24 +35,54 @@ proxies:
   tls: true
   skip-cert-verify: true
   tfo: false
-- name: '[6.0 MB/s] NL_speednode_0015'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
+- name: '[6.5 MB/s] [HTTPS] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af'
+  server: 154.26.139.24
+  port: 443
   type: http
-  udp: true
-  username: 'null'
-- name: '[3.8 MB/s] 🇺🇸US_111|5.7MB/s|R002-260618'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sni: 138.199.35.195
-  sub_tag: R002-260618
   tls: true
-  type: http
-  udp: true
+  skip-cert-verify: true
+  tfo: false
+- name: '[6.1 MB/s] [Hysteria] U⚪🇫🇷ukn[🤖💬🔮🧩]_dokng.com_9e1f9abb'
+  server: 62.210.124.132
+  port: 24667
+  type: hysteria
+  up: 11 Mbps
+  up-speed: 11
+  down: 55 Mbps
+  down-speed: 55
+  auth-str: dongtaiwang.com
+  auth: ZG9uZ3RhaXdhbmcuY29t
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  tfo: false
+- name: '[3.1 MB/s] [VLESS] D🔴🇺🇸hos[🤖💬🔮📺]_dokng.com_a6b6dbf3'
+  server: 112.121.184.194
+  port: 10002
+  type: vless
+  tls: true
+  uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
+  servername: cloudflare.com
+  reality-opts:
+    public-key: Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE
+    short-id: 9c131dce
+  client-fingerprint: firefox
+  skip-cert-verify: true
+  tfo: false
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  name: '[2.5 MB/s] 🇺🇸US_3|1009KB/s'
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: 20 Mbps
+  x-toolall-mihomo: true
 - name: '[2.4 MB/s] [Hysteria] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0de7dbf'
   server: 137.175.82.43
   port: 25672
@@ -66,6 +97,60 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
+  tfo: false
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: '[2.4 MB/s] 美国_加州_16'
+  port: 25672
+  protocol: udp
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- name: '[2.4 MB/s] [Hysteria] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_99929907'
+  server: 195.154.44.227
+  port: 55668
+  type: hysteria
+  up: 20 Mbps
+  up-speed: 20
+  down: 20 Mbps
+  down-speed: 20
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth: Z2l0aHViLmNvbS9BbHZpbjk5OTktbmV3cGFjL2ZhbnFpYW5n
+  skip-cert-verify: true
+  alpn:
+  - h3
+  tfo: false
+- name: '[2.1 MB/s] [Hysteria] D🔴🇺🇸hos[🤖🔮🧩🎵]_dokng.com_1efa26fc'
+  server: 137.175.82.41
+  port: 25672
+  type: hysteria
+  up: 11 Mbps
+  up-speed: 11
+  down: 55 Mbps
+  down-speed: 55
+  auth-str: dongtaiwang.com
+  auth: ZG9uZ3RhaXdhbmcuY29t
+  skip-cert-verify: true
+  alpn:
+  - h3
+  tfo: false
+- name: '[1.9 MB/s] [VLESS] C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_1987f3f0'
+  server: 196.196.148.227
+  port: 443
+  type: vless
+  tls: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  servername: 6d0d3ct.se5.h1clayd.shop
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  udp: true
   tfo: false
 - name: '[1.5 MB/s] [VLESS] C🟠🇸🇪hos[🤖💬🔮🎮]_dokng.com_4e61d565'
   server: 196.196.148.227
