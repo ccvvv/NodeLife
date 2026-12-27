@@ -1,42 +1,31 @@
 proxies:
-- name: '[13.8 MB/s] 🇺🇸US_2304|8.0MB/s|R002-260618'
-  password: 'null'
+- name: '[15.2 MB/s] [HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b'
+  server: 193.176.84.27
   port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
   type: http
-  udp: true
   username: 'null'
-- name: '[12.5 MB/s] NL_speednode_0020'
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[9.4 MB/s] 🇺🇸US_59|8.0MB/s|R002-260618'
-  password: ''
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[8.4 MB/s] [HTTPS] C🟠🇸🇬hos[🤖💬🔮🎵]_dokng.com_098d2cd5'
-  server: 154.26.138.216
-  port: 443
-  type: http
+  password: 'null'
   tls: true
   skip-cert-verify: true
   tfo: false
-- name: '[6.5 MB/s] [HTTPS] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_185196af'
-  server: 154.26.139.24
+- name: '[11.3 MB/s] NL_speednode_0019'
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[8.7 MB/s] 🇺🇸US_26|8.2MB/s|R002-260618'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[7.0 MB/s] [HTTPS] C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_e8bd9ee2'
+  server: 154.26.139.7
   port: 443
   type: http
   tls: true
@@ -57,32 +46,42 @@ proxies:
   alpn:
   - h3
   tfo: false
-- name: '[3.1 MB/s] [VLESS] D🔴🇺🇸hos[🤖💬🔮📺]_dokng.com_a6b6dbf3'
-  server: 112.121.184.194
-  port: 10002
-  type: vless
+- name: '[3.6 MB/s] 🇺🇸US_203|8.5MB/s|R002-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  sub_tag: R002-260618
   tls: true
-  uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
-  servername: cloudflare.com
-  reality-opts:
-    public-key: Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE
-    short-id: 9c131dce
-  client-fingerprint: firefox
+  type: http
+  username: 'null'
+  udp: true
+- name: '[2.7 MB/s] 🇺🇸US_106|9.9MB/s|R002-260618'
+  password: None
+  port: 9002
+  server: 138.199.35.206
   skip-cert-verify: true
-  tfo: false
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: '[2.5 MB/s] 🇺🇸US_3|1009KB/s'
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  sni: www.bing.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[2.5 MB/s] [Hysteria] D🔴🇺🇸hos[🤖🔮🧩🎵]_dokng.com_1db8b948'
+  server: 137.175.82.41
+  port: 25673
   type: hysteria
-  up: 20 Mbps
-  x-toolall-mihomo: true
+  up: 11 Mbps
+  up-speed: 11
+  down: 55 Mbps
+  down-speed: 55
+  auth-str: dongtaiwang.com
+  auth: ZG9uZ3RhaXdhbmcuY29t
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  tfo: false
 - name: '[2.4 MB/s] [Hysteria] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0de7dbf'
   server: 137.175.82.43
   port: 25672
@@ -98,42 +97,18 @@ proxies:
   alpn:
   - h3
   tfo: false
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: '[2.4 MB/s] 美国_加州_16'
-  port: 25672
+- name: '[2.4 MB/s] [Hysteria] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_a5983cf6 [cd8425]'
+  server: 62.210.70.191
+  port: 33221
+  type: hysteria
   protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
   up: 11 Mbps
-- name: '[2.4 MB/s] [Hysteria] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_99929907'
-  server: 195.154.44.227
-  port: 55668
-  type: hysteria
-  up: 20 Mbps
   up-speed: 20
-  down: 20 Mbps
-  down-speed: 20
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth: Z2l0aHViLmNvbS9BbHZpbjk5OTktbmV3cGFjL2ZhbnFpYW5n
-  skip-cert-verify: true
-  alpn:
-  - h3
-  tfo: false
-- name: '[2.1 MB/s] [Hysteria] D🔴🇺🇸hos[🤖🔮🧩🎵]_dokng.com_1efa26fc'
-  server: 137.175.82.41
-  port: 25672
-  type: hysteria
-  up: 11 Mbps
-  up-speed: 11
   down: 55 Mbps
-  down-speed: 55
+  down-speed: 20
   auth-str: dongtaiwang.com
   auth: ZG9uZ3RhaXdhbmcuY29t
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
