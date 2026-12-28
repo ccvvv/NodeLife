@@ -1,13 +1,11 @@
 proxies:
-- name: '[29.3 MB/s] US_speednode_0258'
-  password: 'null'
+- name: '[28.7 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c'
   port: 9002
-  server: 138.199.35.195
+  server: 138.199.35.207
   skip-cert-verify: true
+  tfo: false
   tls: true
   type: http
-  udp: true
-  username: 'null'
 - name: '[28.4 MB/s] US_speednode_0267'
   password: None
   port: 9002
@@ -16,15 +14,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[28.1 MB/s] US_speednode_0189'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.208
+- alterId: 0
+  cipher: auto
+  name: '[27.4 MB/s] 🇬🇧 英国 | GBR 3'
+  port: 11371
+  server: 176.126.192.15
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
-  type: http
+  type: vmess
   udp: true
-  username: 'null'
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: '[26.7 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_022782c1'
   port: 9002
   server: 138.199.35.196
@@ -32,21 +32,15 @@ proxies:
   tfo: false
   tls: true
   type: http
-- name: '[26.2 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_02505421'
+- name: '[26.1 MB/s] US_speednode_0256'
+  password: 'null'
   port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-- name: '[26.0 MB/s] US_speednode_0233'
-  password: None
-  port: 9002
-  server: 138.199.35.214
+  server: 138.199.35.218
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: 'null'
 - name: '[25.8 MB/s] 🇺🇸US_2|4.1MB/s|R002-260618'
   port: 9002
   server: 138.199.35.206
@@ -55,47 +49,59 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[24.9 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_da62835b'
-  password: None
+- name: '[25.2 MB/s] 🇺🇸US_44|8.2MB/s|R002-260618'
+  password: 'null'
   port: 9002
   server: 138.199.35.216
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-  username: 'null'
-- alterId: 0
-  cipher: auto
-  name: '[23.6 MB/s] 🇩🇪DE_11|2.4MB/s'
-  network: tcp
-  port: 1270
-  server: 82.153.62.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: '[22.5 MB/s] US_speednode_0260'
-  password: None
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[22.2 MB/s] 🇺🇸US_177|7.2MB/s|R002-260618'
-  password: ''
-  port: 9002
-  server: 138.199.35.200
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
+  username: 'null'
   udp: true
-  username: ''
-  x-toolall-mihomo: true
+- name: '[24.9 MB/s] 🇺🇸US_2399|7.5MB/s|R002-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[24.2 MB/s] 🇺🇸US_2403|8.2MB/s|Z001-260618'
+  password: None
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[23.5 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df67891b'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- name: '[22.7 MB/s] 🇺🇸US_2442|8.7MB/s|Z001-260618'
+  password: None
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[22.5 MB/s] US_speednode_0245'
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[21.9 MB/s] US_speednode_0264'
   password: None
   port: 9002
@@ -104,15 +110,15 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[21.7 MB/s] US_speednode_0215'
-  password: 'null'
+- name: '[21.8 MB/s] 🇺🇸US_2436|8.3MB/s|Z001-260618'
+  password: None
   port: 9002
-  server: 138.199.35.217
+  server: 138.199.35.220
   skip-cert-verify: true
+  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
 - name: '[21.7 MB/s] 🇺🇸US_248|9.5MB/s|R002-260618'
   password: None
   port: 9002
@@ -123,13 +129,13 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: '[21.0 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ffd3d076'
+- name: '[21.5 MB/s] US_speednode_0251'
   port: 9002
-  server: 138.199.35.209
+  server: 138.199.35.213
   skip-cert-verify: true
-  tfo: false
   tls: true
   type: http
+  udp: true
 - name: '[20.6 MB/s] US_speednode_0225'
   password: 'null'
   port: 9002
@@ -139,6 +145,29 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: '[20.0 MB/s] 🇺🇸US_2416|4.7MB/s|Z001-260618'
+  password: None
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[19.7 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dc3dcee9'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- name: '[18.9 MB/s] US_speednode_0219'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[17.8 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_652faead'
   port: 9002
   server: 138.199.35.206
@@ -146,6 +175,16 @@ proxies:
   tfo: false
   tls: true
   type: http
+- name: '[17.8 MB/s] 🇺🇸US_2420|8.1MB/s|Z001-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[17.5 MB/s] US_speednode_0203'
   password: None
   port: 9002
@@ -155,32 +194,32 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: '[16.5 MB/s] US_speednode_0215 [8214fc]'
-  password: 'null'
+- name: '[16.3 MB/s] US_speednode_0246'
   port: 9002
-  server: 138.199.35.217
+  server: 138.199.35.200
   skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[15.7 MB/s] 🇺🇸US_2431|7.1MB/s|Z001-260618'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.196
+- name: '[15.7 MB/s] [HTTPS] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7cf8e909'
+  port: 443
+  server: 23.133.176.14
   skip-cert-verify: true
-  sub_tag: Z001-260618
+  tfo: false
   tls: true
   type: http
-  udp: true
-  username: 'null'
 - name: '[14.6 MB/s] NL_speednode_0063'
   password: None
   port: 9002
   server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[11.6 MB/s] NL_speednode_0054'
+  password: None
+  port: 9002
+  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
@@ -194,32 +233,17 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- cipher: aes-256-gcm
-  name: '[8.2 MB/s] 🇧🇷[www.v2nodes.com] ss-BR-1626... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.244.213.27
-  type: ss
-- name: '[4.5 MB/s] [HTTPS] D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: http
-  username: 'null'
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: '[2.2 MB/s] 🇫🇷 法国 | FRA 3'
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: 20
+- name: '[2.8 MB/s] [OpenRay] 🇸🇬SG-173'
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -232,30 +256,20 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: 11
-- name: '[1.3 MB/s] RO_speednode_0120'
-  password: 'null'
+- name: '[1.2 MB/s] [HTTPS] D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: http
+- name: '[0.4 MB/s] [HTTPS] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d'
   port: 9002
   server: 193.176.84.16
   skip-cert-verify: true
+  tfo: false
   tls: true
   type: http
-  udp: true
-  username: 'null'
-- alpn:
-  - h3
-  auth: ZG9uZ3RhaXdhbmcuY29t
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  down-speed: 55
-  name: '[0.4 MB/s] [Hysteria] D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_bf159c48'
-  port: 33221
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  tfo: false
-  type: hysteria
-  up: 11 Mbps
-  up-speed: 11
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
