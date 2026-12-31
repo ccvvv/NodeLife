@@ -1,86 +1,84 @@
 proxies:
-- name: '[10.7 MB/s] 🇩🇪DE_3|1.4MB/s'
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[9.7 MB/s] 🇩🇪DE_7|3.6MB/s'
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[6.6 MB/s] SE_speednode_0124'
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[47.0 MB/s] 🇺🇸US_2160|6.5MB/s|Z001-260618'
+- name: '[44.9 MB/s] 🇺🇸US_2185|5.4MB/s|Z001-260618'
   password: None
   port: 9002
-  server: 138.199.35.217
+  server: 138.199.35.210
   skip-cert-verify: true
   sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-- name: '[45.7 MB/s] 🇺🇸US_2146|7.9MB/s|R002-260618'
+- name: '[44.5 MB/s] 🇺🇸US_2181|6.6MB/s|Z001-260618'
   password: 'null'
   port: 9002
-  server: 138.199.35.205
+  server: 138.199.35.198
   skip-cert-verify: true
-  sub_tag: R002-260618
+  sub_tag: Z001-260618
   tls: true
   type: http
+  udp: true
   username: 'null'
-  udp: true
-- name: '[45.0 MB/s] 🇺🇸US_32|10.5MB/s|R002-260618'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: '[44.4 MB/s] 🇺🇸US_2135|5.9MB/s|K001-260618'
-  password: ''
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- name: '[43.9 MB/s] 🇺🇸US_33|2.1MB/s|R002-260618'
+- name: '[44.0 MB/s] 🇺🇸US_2580|6.1MB/s|R002-260618'
   password: None
   port: 9002
   server: 138.199.35.206
   skip-cert-verify: true
+  sni: 138.199.35.206
   sub_tag: R002-260618
   tls: true
   type: http
   username: 'null'
   udp: true
-- name: '[42.5 MB/s] 🇺🇸US_2179|6.4MB/s|Z001-260618'
+- name: '[43.7 MB/s] 🇺🇸US_85|7.0MB/s|R002-260618'
+  password: ''
   port: 9002
-  server: 138.199.35.213
+  server: 138.199.35.200
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[41.4 MB/s] 🇺🇸US_151|6.3MB/s|R002-260618'
+  password: ''
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[40.9 MB/s] 🇺🇸US_2167|8.8MB/s|Z001-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
   skip-cert-verify: true
   sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
+  username: 'null'
+- name: '[40.0 MB/s] 🇺🇸US_169|7.8MB/s|R002-260618'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[39.1 MB/s] 🇺🇸US_2151|7.0MB/s|Z001-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - cipher: aes-256-gcm
   name: '[32.7 MB/s] 🇫🇷FR_120|576KB/s|M003-260806'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
