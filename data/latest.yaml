@@ -8,77 +8,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[44.5 MB/s] 🇺🇸US_2181|6.6MB/s|Z001-260618'
+- name: '[44.2 MB/s] 🇺🇸US_122|8.5MB/s|R002-260618'
   password: 'null'
   port: 9002
-  server: 138.199.35.198
+  server: 138.199.35.202
   skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[44.0 MB/s] 🇺🇸US_2580|6.1MB/s|R002-260618'
-  password: None
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sni: 138.199.35.206
+  sni: 138.199.35.202
   sub_tag: R002-260618
   tls: true
   type: http
   username: 'null'
   udp: true
-- name: '[43.7 MB/s] 🇺🇸US_85|7.0MB/s|R002-260618'
-  password: ''
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[41.4 MB/s] 🇺🇸US_151|6.3MB/s|R002-260618'
-  password: ''
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[40.9 MB/s] 🇺🇸US_2167|8.8MB/s|Z001-260618'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[40.0 MB/s] 🇺🇸US_169|7.8MB/s|R002-260618'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: '[39.1 MB/s] 🇺🇸US_2151|7.0MB/s|Z001-260618'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - cipher: aes-256-gcm
   name: '[32.7 MB/s] 🇫🇷FR_120|576KB/s|M003-260806'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -87,3 +27,17 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- alpn:
+  - h3
+  auth: ZG9uZ3RhaXdhbmcuY29t
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  down-speed: 55
+  name: '[1.8 MB/s] [Hysteria] D🔴🇺🇸hos[🤖💬🔮📺]_dokng.com_7b949e55'
+  port: 11008
+  server: 38.6.222.132
+  skip-cert-verify: true
+  tfo: false
+  type: hysteria
+  up: 11 Mbps
+  up-speed: 11
