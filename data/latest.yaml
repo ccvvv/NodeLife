@@ -1,23 +1,80 @@
 proxies:
-- name: '[44.9 MB/s] 🇺🇸US_2185|5.4MB/s|Z001-260618'
+- name: '[45.0 MB/s] 🇺🇸US_32|10.5MB/s|R002-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[44.4 MB/s] 🇺🇸US_2135|5.9MB/s|K001-260618'
+  password: ''
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[43.9 MB/s] 🇺🇸US_2147|5.9MB/s|R002-260618'
   password: None
   port: 9002
-  server: 138.199.35.210
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[43.3 MB/s] 🇺🇸US_127|7.0MB/s|R002-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[40.9 MB/s] 🇺🇸US_2167|8.8MB/s|Z001-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
   skip-cert-verify: true
   sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-- name: '[44.2 MB/s] 🇺🇸US_122|8.5MB/s|R002-260618'
-  password: 'null'
+  username: 'null'
+- name: '[39.3 MB/s] 🇺🇸US_175|4.9MB/s|R002-260618'
   port: 9002
-  server: 138.199.35.202
+  server: 138.199.35.215
   skip-cert-verify: true
-  sni: 138.199.35.202
+  sni: 138.199.35.215
   sub_tag: R002-260618
   tls: true
   type: http
+  udp: true
+- name: '[38.5 MB/s] 🇺🇸US_2714|9.7MB/s|P002-260618'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
   username: 'null'
+  udp: true
+- name: '[35.9 MB/s] 🇺🇸US_2155|5.6MB/s|Z001-260618'
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
   udp: true
 - cipher: aes-256-gcm
   name: '[32.7 MB/s] 🇫🇷FR_120|576KB/s|M003-260806'
@@ -27,17 +84,3 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- alpn:
-  - h3
-  auth: ZG9uZ3RhaXdhbmcuY29t
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  down-speed: 55
-  name: '[1.8 MB/s] [Hysteria] D🔴🇺🇸hos[🤖💬🔮📺]_dokng.com_7b949e55'
-  port: 11008
-  server: 38.6.222.132
-  skip-cert-verify: true
-  tfo: false
-  type: hysteria
-  up: 11 Mbps
-  up-speed: 11
